@@ -35,21 +35,13 @@
       };
 
       img.addEventListener("load", () => {
-        if (img.naturalWidth > 0) {
-          showImage();
-        } else {
-          showFallback();
-        }
+        if (img.naturalWidth > 0) showImage();
       });
 
       img.addEventListener("error", showFallback);
 
-      if (img.complete) {
-        if (img.naturalWidth > 0) {
-          showImage();
-        } else {
-          showFallback();
-        }
+      if (img.complete && img.naturalWidth > 0) {
+        showImage();
       }
     });
   }
