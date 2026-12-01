@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 54" width="240" height="54" role="img" aria-label="RUH POD Corporate">
+  <g fill="none" stroke="#b59257" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(6, 7)">
+    <!-- 7-petal lotus emblem matching RUH POD brand mark -->
+    <path d="M22 32 C18 22, 18 11, 22 4 C26 11, 26 22, 22 32 Z" />
+    <path d="M22 32 C14 25, 10 16, 11 9 C17 14, 20 23, 22 32 Z" />
+    <path d="M22 32 C30 25, 34 16, 33 9 C27 14, 24 23, 22 32 Z" />
+    <path d="M22 32 C11 29, 4 23, 3 16 C10 18, 17 24, 22 32 Z" />
+    <path d="M22 32 C33 29, 40 23, 41 16 C34 18, 27 24, 22 32 Z" />
+    <line x1="7" y1="34" x2="37" y2="34" stroke-width="1.2" opacity="0.7" />
+  </g>
+  <text x="58" y="30" font-family="'Cormorant Garamond', Georgia, serif" font-size="25" font-weight="600" letter-spacing="4" fill="#162c23">RUH POD</text>
+  <text x="59" y="45" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="600" letter-spacing="4" fill="#b59257">CORPORATE</text>
+</svg>

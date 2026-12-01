@@ -1,0 +1,8 @@
+Place supplied RUH POD assets in this folder:
+- assets/ruh-pod-corporate-catalogue.pdf
+- assets/images/ruh-pod-logo.svg
+- assets/images/hero-pod.jpg
+- assets/images/pod-1.jpg
+- assets/images/pod-2.jpg
+- assets/images/pod-3.jpg
+- assets/images/customisation-example.jpg
