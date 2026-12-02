@@ -7,6 +7,7 @@
 
   const RUH_POD_CONFIG = {
     businessEmail: "Ruhpodgifts@gmail.com",
+    lushEmail: "lushatjennybulk@gmail.com",
     phoneDisplay: "+91 94812 41290",
     whatsappNumber: "919481241290",
     cataloguePath: "assets/ruh-pod-corporate-catalogue.pdf",
@@ -122,12 +123,14 @@
       link.addEventListener("click", async (event) => {
         if (window.location.protocol.startsWith("http")) {
           event.preventDefault();
+          const targetHref = link.getAttribute("href") || RUH_POD_CONFIG.cataloguePath;
+          const fileName = link.getAttribute("data-download-name") || "RUH-POD-Corporate-Brochure.pdf";
           try {
-            const res = await fetch(RUH_POD_CONFIG.cataloguePath, { method: "HEAD" });
+            const res = await fetch(targetHref, { method: "HEAD" });
             if (res.ok) {
               const tempLink = document.createElement("a");
-              tempLink.href = RUH_POD_CONFIG.cataloguePath;
-              tempLink.download = "RUH-POD-Corporate-Brochure.pdf";
+              tempLink.href = targetHref;
+              tempLink.download = fileName;
               document.body.appendChild(tempLink);
               tempLink.click();
               tempLink.remove();
@@ -183,6 +186,7 @@
       }
 
       const data = {
+        brand: form.brand ? form.brand.value : "RUH POD",
         name: form.name.value.trim(),
         company: form.company.value.trim(),
         designation: form.designation.value.trim(),
@@ -195,8 +199,16 @@
         message: form.message.value.trim() || "None"
       };
 
+      const targetEmail =
+        data.brand === "Lush at Jenny's"
+          ? RUH_POD_CONFIG.lushEmail
+          : data.brand === "Combined"
+          ? `${RUH_POD_CONFIG.businessEmail},${RUH_POD_CONFIG.lushEmail}`
+          : RUH_POD_CONFIG.businessEmail;
+
       const formattedBody = [
-        `RUH POD — Corporate Enquiry`,
+        `${data.brand} — Corporate Enquiry`,
+        `Enquiry For: ${data.brand}`,
         `Name: ${data.name}`,
         `Company: ${data.company}`,
         `Designation: ${data.designation}`,
@@ -225,7 +237,7 @@
       }
 
       if (summaryEl) {
-        summaryEl.textContent = `Prepared corporate brief for ${data.company} (${data.quantity}). Send directly to ${RUH_POD_CONFIG.businessEmail} or WhatsApp (${RUH_POD_CONFIG.phoneDisplay}) below:`;
+        summaryEl.textContent = `Prepared corporate brief for ${data.company} (${data.quantity}). Send directly to ${targetEmail} or WhatsApp (${RUH_POD_CONFIG.phoneDisplay}) below:`;
       }
 
       if (previewEl) {
@@ -233,9 +245,10 @@
       }
 
       if (confirmEmailBtn) {
-        const subject = encodeURIComponent(`Corporate Enquiry — ${data.company} (${data.quantity})`);
+        const subject = encodeURIComponent(`${data.brand} Enquiry — ${data.company} (${data.quantity})`);
         const body = encodeURIComponent(formattedBody);
-        confirmEmailBtn.href = `mailto:${RUH_POD_CONFIG.businessEmail}?subject=${subject}&body=${body}`;
+        confirmEmailBtn.textContent = `Email ${targetEmail}`;
+        confirmEmailBtn.href = `mailto:${targetEmail}?subject=${subject}&body=${body}`;
       }
 
       if (confirmWhatsappBtn) {

@@ -1002,6 +1002,58 @@ textarea {
 }
 
 /* ==========================================================================
+   SECTION 7B: LUSH AT JENNY'S (SISTER CONCERN — EDIBLES & BULK)
+   ========================================================================== */
+.section-lush {
+  background-color: var(--bg-paper);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.lush-layout {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: clamp(2.25rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.lush-subtitle {
+  margin: 0.5rem 0 1.25rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.28rem;
+  color: var(--gold);
+}
+
+.lush-credentials {
+  margin-top: 1rem;
+  padding: 1rem 1.2rem;
+  background-color: var(--bg-ivory);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--ink-secondary);
+}
+
+.lush-credentials a {
+  color: var(--green-deep);
+  border-bottom: 1px solid var(--gold-hairline);
+}
+
+.lush-footer-links {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.15rem 2rem;
+}
+
+.num-lining {
+  font-variant-numeric: lining-nums tabular-nums;
+  font-feature-settings: "lnum" 1, "tnum" 1;
+}
+
+/* ==========================================================================
    SECTION 8: CONTACT / CORPORATE ENQUIRIES
    ========================================================================== */
 .section-contact {
@@ -1112,6 +1164,7 @@ textarea {
 }
 
 .form-field input,
+.form-field select,
 .form-field textarea {
   width: 100%;
   padding: 0.78rem 0.9rem;
@@ -1124,6 +1177,7 @@ textarea {
 }
 
 .form-field input:focus,
+.form-field select:focus,
 .form-field textarea:focus {
   outline: none;
   border-color: var(--green-deep);
@@ -1331,6 +1385,7 @@ textarea {
   .customisation-layout,
   .experience-showcase,
   .experience-steps-strip,
+  .lush-layout,
   .contact-layout {
     grid-template-columns: 1fr;
   }
