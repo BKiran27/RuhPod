@@ -1,31 +1,20 @@
-# RUH POD — Single-Page Corporate Website
+# RUH POD & Lush at Jenny’s — Self-Contained Corporate Website
 
-A minimalist, responsive, one-page scrolling corporate website built for **RUH POD** using pure semantic HTML, CSS, and vanilla JavaScript.
+A mobile-first, responsive, single-page corporate website built as a self-contained `index.html` (inline critical CSS + inline deferred JavaScript) and hosted on GitHub Pages at **https://bkiran27.github.io/RuhPod/**.
 
-## Configured Corporate Contact Details
+## Contact & Credentials
+- **Founder:** D. Jenifer Grace
+- **RUH POD Email:** `Ruhpodgifts@gmail.com`
+- **Lush at Jenny’s Bulk Email:** `lushatjennybulk@gmail.com`
+- **Phone & WhatsApp:** `+91 94812 41290`
+- **FSSAI Lic. No.:** `21226187003910`
 
-- **Business Email:** `Ruhpodgifts@gmail.com`
-- **Phone / WhatsApp:** `+91 94812 41290` (`919481241290` for WhatsApp links)
+## Repository Contents
+- `index.html` — Complete self-contained 12-section website with WCAG 2.1 AA contrast, semantic HTML5, JSON-LD (`Organization` + 4 `Product` schemas), responsive `<picture>` WebP/JPEG `srcset` images, keyboard-accessible 7-day audio timeline, and validated corporate enquiry form.
+- `assets/images/` — Responsive `800w` and `1600w` WebP + JPEG photography sets for every edition and section, plus `ruh-pod-logo.svg`.
+- `assets/ruh-pod-corporate-catalogue.pdf` — RUH POD Corporate Brochure PDF.
+- `assets/lush-at-jennys-brochure.pdf` — Lush at Jenny’s 2-Page Corporate Brochure PDF.
 
-## Project Structure
-
-- `index.html` — Single continuous scrolling page with SEO metadata, sticky navigation (persistent mobile Corporate Enquiry CTA), all 8 brief sections, corporate procurement workflow, procurement FAQ, and the 10-field Corporate Enquiry form.
-- `styles.css` — Deep green, sage green, warm gold, and warm neutral editorial styling with responsive tablet/mobile layouts.
-- `script.js` — Smooth scrolling, active section tracking, automatic asset swap/fallback, pod & corporate solution enquiry pre-fill, interactive 7-day audio preview, catalogue download check, and enquiry form validation/dispatch (`Ruhpodgifts@gmail.com` & WhatsApp `919481241290`).
-- `assets/` — Place your supplied brand assets here:
-  - `assets/images/ruh-pod-logo.svg` (or update extension in `index.html` to `.png`)
-  - `assets/images/hero-pod.jpg`
-  - `assets/images/pod-1.jpg`
-  - `assets/images/pod-2.jpg`
-  - `assets/images/pod-3.jpg`
-  - `assets/images/customisation-example.jpg`
-  - `assets/ruh-pod-corporate-catalogue.pdf`
-
-## Finalising Approved Brand Content
-
-Bracketed `[...]` slots in `index.html` and `script.js` mark where your exact approved copy should be pasted without inventing products or altering brand language:
-
-1. **About Us & Our Philosophy** (`#about`, `#philosophy`): Exact approved introduction, background, and philosophy statement.
-2. **The Pods** (`#pods`): Actual product names, short descriptions, itemised contents, intended experience, and supplied photos (`pod-1.jpg`–`pod-3.jpg`; duplicate `<article class="pod-card">` blocks if you have more editions).
-3. **Customisation** (`#customisation`): Actual branding/packaging examples and `customisation-example.jpg`.
-4. **Seven-Day Guided Audio** (`#experience`): Exact titles in `index.html` and day descriptions in `dayDetails` inside `script.js`.
+## Configuration Notes (Inside `index.html`)
+- **Daily Audio Files:** Update `audioUrl` inside `DAYS_DATA` (search `REPLACE WITH REAL AUDIO FILE URLs`) when MP3 recordings are ready.
+- **Form Endpoint:** Set `FORM_SUBMISSION_ENDPOINT` (search `SET FORM SUBMISSION ENDPOINT HERE`) to connect a backend/Formspree webhook alongside direct Email & WhatsApp dispatch.

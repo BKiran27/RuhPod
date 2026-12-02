@@ -6,73 +6,1514 @@
   <title>RUH POD | Wise, the simple. — Luxury Corporate Gifting &amp; 7-Day Experience</title>
   <meta
     name="description"
-    content="A thoughtfully curated 7-day, 5-senses luxury corporate gifting experience designed to transform corporate appreciation into something meaningful. Pause Pod, Clarity Pod, Gratitude Pod, and AI Detox Box."
-  />
-  <meta
-    name="keywords"
-    content="RUH POD, Wise the simple, luxury corporate gifting, 7-day 5-senses experience, Pause Pod, Clarity Pod, Gratitude Pod, AI Detox Box, Lush at Jenny's, D. Jenifer Grace"
+    content="RUH POD — Wise, the simple. A thoughtfully curated 7-day, 5-senses luxury corporate gifting experience designed to transform corporate appreciation into something meaningful, alongside sister concern Lush at Jenny's."
   />
   <meta name="robots" content="index, follow" />
 
-  <!-- Open Graph / Social Sharing -->
+  <!-- Open Graph & Twitter Card Previews -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://bkiran27.github.io/RuhPod/" />
-  <meta property="og:title" content="RUH POD | A Gift Is a Moment. An Experience Stays With You." />
+  <meta property="og:title" content="RUH POD | Wise, the simple. — Luxury Corporate Gifting &amp; 7-Day Experience" />
   <meta
     property="og:description"
     content="A thoughtfully curated 7-day, 5-senses experience designed to transform corporate appreciation into something meaningful."
   />
-  <meta property="og:image" content="https://bkiran27.github.io/RuhPod/assets/images/hero-pod.jpg" />
+  <meta property="og:image" content="https://bkiran27.github.io/RuhPod/assets/images/hero-pod-1600w.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="RUH POD | Wise, the simple." />
+  <meta
+    name="twitter:description"
+    content="Luxury 7-day, 5-senses corporate gifting experiences by RUH POD, alongside artisan bakes by Lush at Jenny's."
+  />
+  <meta name="twitter:image" content="https://bkiran27.github.io/RuhPod/assets/images/hero-pod-1600w.jpg" />
 
-  <!-- Typography: Editorial Serif + Modern Sans-Serif -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/ruh-pod-logo.svg" />
+
+  <!-- Non-blocking Web Fonts with System Fallback Stack -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap"
     rel="stylesheet"
   />
 
-  <link rel="icon" type="image/svg+xml" href="assets/images/ruh-pod-logo.svg" />
-  <link rel="stylesheet" href="styles.css" />
-
-  <!-- Structured Data -->
+  <!-- Structured Data: Organization + 4 Product Editions -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "RUH POD",
-      "url": "https://bkiran27.github.io/RuhPod/",
-      "logo": "https://bkiran27.github.io/RuhPod/assets/images/ruh-pod-logo.svg",
-      "founder": {
-        "@type": "Person",
-        "name": "D. Jenifer Grace"
-      },
-      "description": "A thoughtfully curated 7-day, 5-senses luxury corporate gifting experience.",
-      "email": "Ruhpodgifts@gmail.com",
-      "telephone": "+91-9481241290",
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "Corporate Enquiries",
-        "telephone": "+91-9481241290",
-        "email": "Ruhpodgifts@gmail.com",
-        "availableLanguage": "English"
-      }
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://bkiran27.github.io/RuhPod/#organization",
+          "name": "RUH POD",
+          "alternateName": "RUH POD — Wise, the simple.",
+          "url": "https://bkiran27.github.io/RuhPod/",
+          "logo": "https://bkiran27.github.io/RuhPod/assets/images/ruh-pod-logo.svg",
+          "founder": {
+            "@type": "Person",
+            "name": "D. Jenifer Grace"
+          },
+          "email": "Ruhpodgifts@gmail.com",
+          "telephone": "+91-9481241290",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "Corporate Enquiries",
+            "email": "Ruhpodgifts@gmail.com",
+            "telephone": "+91-9481241290",
+            "availableLanguage": "English"
+          }
+        },
+        {
+          "@type": "Product",
+          "name": "Pause Pod",
+          "brand": { "@id": "https://bkiran27.github.io/RuhPod/#organization" },
+          "image": "https://bkiran27.github.io/RuhPod/assets/images/pod-2-1600w.jpg",
+          "description": "A moment to slow down and reconnect. Designed for busy teams with the 7-day, 5-senses core ritual box."
+        },
+        {
+          "@type": "Product",
+          "name": "Clarity Pod",
+          "brand": { "@id": "https://bkiran27.github.io/RuhPod/#organization" },
+          "image": "https://bkiran27.github.io/RuhPod/assets/images/pod-3-1600w.jpg",
+          "description": "Reflection and perspective. Designed for leadership transitions and executive retreats with the 7-day, 5-senses core ritual box."
+        },
+        {
+          "@type": "Product",
+          "name": "Gratitude Pod",
+          "brand": { "@id": "https://bkiran27.github.io/RuhPod/#organization" },
+          "image": "https://bkiran27.github.io/RuhPod/assets/images/core-box-1600w.jpg",
+          "description": "Appreciation for dedicated employees, long-standing clients, and milestones with the 7-day, 5-senses core ritual box."
+        },
+        {
+          "@type": "Product",
+          "name": "AI Detox Box",
+          "brand": { "@id": "https://bkiran27.github.io/RuhPod/#organization" },
+          "image": "https://bkiran27.github.io/RuhPod/assets/images/pod-4-ai-detox-1600w.jpg",
+          "description": "A screen-free sensory experience designed for technology and knowledge teams with the 7-day, 5-senses core ritual box."
+        }
+      ]
     }
   </script>
+
+  <!-- Inlined Mobile-First Critical CSS -->
+  <style>
+    :root {
+      --forest: #123d30;
+      --emerald: #0b2922;
+      --gold: #c5a46d;
+      --gold-ink: #6e5222;
+      --gold-line: rgba(197, 164, 109, 0.42);
+      --ivory: #f7f4ec;
+      --beige: #eae3d5;
+      --surface: #fcfaf4;
+      --charcoal: #242722;
+      --muted: #454842;
+      --border: rgba(18, 61, 48, 0.16);
+      --error: #8b2021;
+
+      --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+      --header-h: 68px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      overflow-x: clip;
+      font-family: var(--font-sans);
+      font-weight: 400;
+      line-height: 1.72;
+      color: var(--charcoal);
+      background-color: var(--ivory);
+      -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: rgba(197, 164, 109, 0.22);
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+      color: inherit;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      padding: 0.85rem 1.25rem;
+      background-color: var(--emerald);
+      color: var(--ivory);
+      z-index: 2000;
+    }
+
+    .skip-link:focus {
+      left: 0.75rem;
+      top: 0.75rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin-inline: auto;
+      padding-inline: clamp(1rem, 4vw, 3rem);
+    }
+
+    .section {
+      padding-block: clamp(3.75rem, 8vw, 7.5rem);
+      scroll-margin-top: var(--header-h);
+    }
+
+    /* Typography */
+    .eyebrow {
+      margin: 0 0 0.85rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-ink);
+    }
+
+    .eyebrow-light {
+      color: var(--gold);
+    }
+
+    .section-title {
+      margin: 0 0 1.1rem;
+      font-family: var(--font-serif);
+      font-weight: 500;
+      font-size: clamp(1.95rem, 4vw, 3.2rem);
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+      color: var(--emerald);
+    }
+
+    .subsection-title {
+      margin: 0 0 0.85rem;
+      font-family: var(--font-serif);
+      font-weight: 500;
+      font-size: clamp(1.5rem, 2.5vw, 2.15rem);
+      line-height: 1.18;
+      color: var(--emerald);
+    }
+
+    .lead-copy {
+      margin: 0 0 1.25rem;
+      font-size: clamp(1.02rem, 1.5vw, 1.14rem);
+      line-height: 1.8;
+      color: var(--charcoal);
+    }
+
+    .body-copy {
+      margin: 0 0 1.25rem;
+      font-size: 0.96rem;
+      line-height: 1.8;
+      color: var(--muted);
+    }
+
+    .gold-divider {
+      width: 64px;
+      height: 1px;
+      background-color: var(--gold);
+      margin-block: 1.5rem;
+    }
+
+    .num-lining {
+      font-variant-numeric: lining-nums tabular-nums;
+      font-feature-settings: "lnum" 1, "tnum" 1;
+    }
+
+    /* Buttons & Links (Min 44x44 tap targets on mobile) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-height: 44px;
+      padding: 0.78rem 1.45rem;
+      border: 1px solid transparent;
+      border-radius: 2px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background-color 0.25s var(--ease), color 0.25s var(--ease),
+        border-color 0.25s var(--ease);
+    }
+
+    .btn:focus-visible,
+    .text-link:focus-visible,
+    .nav-link:focus-visible,
+    .timeline-tab:focus-visible,
+    .menu-toggle:focus-visible,
+    .mobile-nav-link:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    .btn-primary {
+      background-color: var(--forest);
+      color: var(--ivory);
+      border-color: var(--forest);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--emerald);
+      border-color: var(--gold);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--emerald);
+      border-color: rgba(18, 61, 48, 0.42);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--forest);
+      color: var(--ivory);
+      border-color: var(--forest);
+    }
+
+    .btn-gold-outline {
+      background-color: transparent;
+      color: var(--ivory);
+      border-color: var(--gold);
+    }
+
+    .btn-gold-outline:hover {
+      background-color: var(--gold);
+      color: var(--emerald);
+    }
+
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      min-height: 44px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--forest);
+      border-bottom: 1px solid var(--gold-line);
+      transition: color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .text-link:hover {
+      color: var(--gold-ink);
+      border-color: var(--gold-ink);
+    }
+
+    /* =====================================================================
+       1. HEADER (Mobile-first, shrinking on desktop scroll)
+       ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      height: var(--header-h);
+      background-color: var(--ivory);
+      border-bottom: 1px solid var(--border);
+      transition: height 0.28s var(--ease), box-shadow 0.28s var(--ease);
+    }
+
+    .site-header.is-scrolled {
+      box-shadow: 0 8px 28px rgba(11, 41, 34, 0.08);
+      border-bottom-color: var(--gold-line);
+    }
+
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      flex-shrink: 0;
+      min-height: 44px;
+    }
+
+    .brand-logo-img {
+      height: 30px;
+      width: auto;
+      max-width: 136px;
+      object-fit: contain;
+    }
+
+    .primary-nav {
+      display: none;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-shrink: 0;
+    }
+
+    .btn-header-cta {
+      min-height: 44px;
+      padding: 0.5rem 0.72rem;
+      font-size: 0.65rem;
+      letter-spacing: 0.07em;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      cursor: pointer;
+    }
+
+    .menu-line {
+      width: 18px;
+      height: 1.5px;
+      background-color: var(--emerald);
+      transition: transform 0.25s ease;
+    }
+
+    .menu-toggle[aria-expanded="true"] .menu-line:first-child {
+      transform: translateY(3.25px) rotate(45deg);
+    }
+
+    .menu-toggle[aria-expanded="true"] .menu-line:last-child {
+      transform: translateY(-3.25px) rotate(-45deg);
+    }
+
+    .mobile-drawer {
+      position: fixed;
+      top: var(--header-h);
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 999;
+      background-color: var(--ivory);
+      border-top: 1px solid var(--border);
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 1.25rem clamp(1rem, 4vw, 2rem) 2.5rem;
+    }
+
+    .mobile-drawer[hidden] {
+      display: none;
+    }
+
+    .mobile-nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+    }
+
+    .mobile-nav-link {
+      display: flex;
+      align-items: center;
+      min-height: 48px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-drawer-footer {
+      margin-top: 1.5rem;
+      display: grid;
+      gap: 0.75rem;
+      font-size: 0.9rem;
+      color: var(--forest);
+    }
+
+    /* Media Frames */
+    .media-frame {
+      margin: 0;
+      overflow: hidden;
+      background-color: var(--beige);
+      border: 1px solid var(--border);
+    }
+
+    .media-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.75s var(--ease);
+    }
+
+    .ratio-hero {
+      aspect-ratio: 4 / 3;
+    }
+
+    .ratio-3-2 {
+      aspect-ratio: 3 / 2;
+    }
+
+    .ratio-1-1 {
+      aspect-ratio: 1 / 1;
+    }
+
+    /* =====================================================================
+       2. HERO (Mobile-first)
+       ===================================================================== */
+    .section-hero {
+      padding-block: 2.5rem 3.5rem;
+      background-color: var(--ivory);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+      align-items: center;
+    }
+
+    .hero-title {
+      margin: 0 0 1.25rem;
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: clamp(2.35rem, 6vw, 4.35rem);
+      line-height: 1.07;
+      letter-spacing: -0.015em;
+      color: var(--emerald);
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--forest);
+    }
+
+    .hero-lead {
+      margin: 0 0 1.85rem;
+      max-width: 34rem;
+      font-size: 1rem;
+      color: var(--muted);
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-ctas .btn {
+      width: 100%;
+    }
+
+    /* =====================================================================
+       3. OUR PHILOSOPHY
+       ===================================================================== */
+    .section-philosophy {
+      background-color: var(--emerald);
+      color: var(--ivory);
+      text-align: center;
+    }
+
+    .philosophy-inner {
+      max-width: 46rem;
+      margin-inline: auto;
+    }
+
+    .philosophy-quote {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: clamp(1.85rem, 4vw, 3rem);
+      line-height: 1.22;
+      color: var(--ivory);
+    }
+
+    .philosophy-inner .gold-divider {
+      margin-inline: auto;
+    }
+
+    .philosophy-copy {
+      margin: 0 auto 1.25rem;
+      max-width: 40rem;
+      font-size: 0.98rem;
+      color: rgba(247, 244, 236, 0.88);
+    }
+
+    .philosophy-sign {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.2rem;
+      color: var(--gold);
+    }
+
+    /* =====================================================================
+       4. THE COLLECTIONS
+       ===================================================================== */
+    .section-collections {
+      background-color: var(--ivory);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header-split {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .collections-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .edition-card {
+      display: flex;
+      flex-direction: column;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      transition: border-color 0.3s var(--ease);
+    }
+
+    .edition-card:hover {
+      border-color: var(--gold);
+    }
+
+    .edition-card:hover .media-frame img {
+      transform: scale(1.03);
+    }
+
+    .edition-body {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      padding: 1.5rem;
+    }
+
+    .edition-kicker {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-ink);
+      margin-bottom: 0.4rem;
+    }
+
+    .edition-title {
+      margin: 0 0 0.55rem;
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      font-weight: 500;
+      color: var(--emerald);
+    }
+
+    .edition-desc {
+      margin: 0 0 1rem;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .edition-benefits {
+      margin: 0 0 1.1rem;
+      padding-left: 1.15rem;
+      display: grid;
+      gap: 0.38rem;
+      font-size: 0.88rem;
+      color: var(--charcoal);
+    }
+
+    .edition-ideal {
+      margin: 0 0 1.35rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .edition-ideal strong {
+      color: var(--forest);
+    }
+
+    .edition-footer {
+      margin-top: auto;
+    }
+
+    .edition-footer .btn {
+      width: 100%;
+    }
+
+    .collections-shared-note {
+      margin: 2rem 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* =====================================================================
+       5. THE 5-SENSORY CORE BOX
+       ===================================================================== */
+    .section-core {
+      background-color: var(--beige);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .core-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .core-list {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      gap: 0.65rem;
+      font-size: 0.95rem;
+      color: var(--charcoal);
+    }
+
+    .core-list li::marker {
+      color: var(--forest);
+      font-weight: 600;
+    }
+
+    /* =====================================================================
+       6. THE 7-DAY EXPERIENCE
+       ===================================================================== */
+    .section-experience {
+      background-color: var(--forest);
+      color: var(--ivory);
+    }
+
+    .section-experience .section-title {
+      color: var(--ivory);
+    }
+
+    .section-experience .body-copy {
+      color: rgba(247, 244, 236, 0.84);
+    }
+
+    .senses-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: center;
+      margin-bottom: 3rem;
+    }
+
+    .senses-list {
+      display: grid;
+    }
+
+    .sense-item {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.25rem;
+      padding-block: 1rem;
+      border-bottom: 1px solid rgba(197, 164, 109, 0.28);
+    }
+
+    .sense-item:first-child {
+      border-top: 1px solid rgba(197, 164, 109, 0.28);
+    }
+
+    .sense-label {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .sense-text {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--ivory);
+    }
+
+    .timeline-box {
+      padding: clamp(1.25rem, 3.5vw, 2.75rem);
+      background-color: var(--emerald);
+      border: 1px solid rgba(197, 164, 109, 0.32);
+    }
+
+    .timeline-tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.5rem;
+      margin-block: 1.5rem;
+    }
+
+    .timeline-tab {
+      min-height: 52px;
+      padding: 0.7rem 0.75rem;
+      background-color: rgba(247, 244, 236, 0.04);
+      border: 1px solid rgba(197, 164, 109, 0.28);
+      border-radius: 2px;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .timeline-tab:last-child {
+      grid-column: 1 / -1;
+    }
+
+    .timeline-tab:hover {
+      background-color: rgba(197, 164, 109, 0.12);
+    }
+
+    .timeline-tab.is-active {
+      background-color: rgba(197, 164, 109, 0.2);
+      border-color: var(--gold);
+    }
+
+    .tab-day {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .tab-name {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      color: var(--ivory);
+    }
+
+    .timeline-panel {
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(197, 164, 109, 0.25);
+    }
+
+    .panel-title {
+      margin: 0 0 0.35rem;
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 500;
+      color: var(--gold);
+    }
+
+    .panel-meta {
+      margin: 0 0 0.85rem;
+      font-size: 0.76rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(247, 244, 236, 0.78);
+    }
+
+    .panel-copy {
+      margin: 0 0 1.35rem;
+      max-width: 48rem;
+      font-size: 0.96rem;
+      color: rgba(247, 244, 236, 0.9);
+    }
+
+    .audio-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem 1.25rem;
+    }
+
+    .audio-status {
+      font-size: 0.84rem;
+      color: var(--gold);
+    }
+
+    /* =====================================================================
+       7. CORPORATE GIFTING
+       ===================================================================== */
+    .section-corporate {
+      background-color: var(--ivory);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      margin-block: 2rem 2.25rem;
+    }
+
+    .benefit-card {
+      padding: 1.65rem;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .benefit-num {
+      display: inline-block;
+      margin-bottom: 0.6rem;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      color: var(--gold-ink);
+    }
+
+    .benefit-card h3 {
+      margin: 0 0 0.45rem;
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 500;
+      color: var(--emerald);
+    }
+
+    .benefit-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .custom-branded-feature {
+      padding: clamp(1.5rem, 3.5vw, 2.5rem);
+      background-color: var(--beige);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      align-items: flex-start;
+    }
+
+    .custom-branded-feature h3 {
+      margin: 0 0 0.45rem;
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      font-weight: 500;
+      color: var(--emerald);
+    }
+
+    .custom-branded-feature p {
+      margin: 0;
+      max-width: 44rem;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    /* =====================================================================
+       8. CUSTOMISATION & ADD-ONS
+       ===================================================================== */
+    .section-customisation {
+      background-color: var(--beige);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .split-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+      align-items: center;
+    }
+
+    .custom-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.15rem;
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+    }
+
+    .custom-point h3 {
+      margin: 0 0 0.25rem;
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-weight: 500;
+      color: var(--emerald);
+    }
+
+    .custom-point p {
+      margin: 0;
+      font-size: 0.91rem;
+      color: var(--muted);
+    }
+
+    /* =====================================================================
+       9. LUSH AT JENNY'S
+       ===================================================================== */
+    .section-lush {
+      background-color: var(--ivory);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .lush-tagline {
+      margin: 0.35rem 0 1.1rem;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.25rem;
+      color: var(--gold-ink);
+    }
+
+    .lush-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.1rem;
+      padding-block: 1.35rem;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1.5rem;
+    }
+
+    .lush-item h3 {
+      margin: 0 0 0.2rem;
+      font-family: var(--font-serif);
+      font-size: 1.28rem;
+      font-weight: 500;
+      color: var(--emerald);
+    }
+
+    .lush-item p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .lush-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.85rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .lush-actions .btn {
+      width: 100%;
+    }
+
+    .lush-contact-note {
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: grid;
+      gap: 0.35rem;
+    }
+
+    .lush-contact-note a {
+      color: var(--forest);
+      font-weight: 500;
+      border-bottom: 1px solid var(--gold-line);
+    }
+
+    /* =====================================================================
+       10. FOUNDER STORY
+       ===================================================================== */
+    .section-founder {
+      background-color: var(--beige);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .founder-sig {
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .founder-name {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      color: var(--emerald);
+    }
+
+    .founder-role {
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-ink);
+    }
+
+    /* =====================================================================
+       11. ENQUIRY FORM
+       ===================================================================== */
+    .section-enquiry {
+      background-color: var(--ivory);
+    }
+
+    .enquiry-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+      align-items: start;
+    }
+
+    .pricing-note {
+      display: inline-block;
+      padding: 0.5rem 0.85rem;
+      background-color: var(--beige);
+      border-left: 2px solid var(--gold);
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: var(--emerald);
+      margin-bottom: 1.5rem;
+    }
+
+    .contact-ledger {
+      border-top: 1px solid var(--border);
+      margin-bottom: 1.5rem;
+    }
+
+    .ledger-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      padding-block: 0.85rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .ledger-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-ink);
+    }
+
+    .ledger-val {
+      font-family: var(--font-serif);
+      font-size: 1.28rem;
+      color: var(--emerald);
+      word-break: break-word;
+    }
+
+    .ledger-link {
+      border-bottom: 1px solid var(--gold-line);
+      align-self: flex-start;
+    }
+
+    .form-card {
+      padding: clamp(1.35rem, 3.5vw, 2.5rem);
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .form-fields {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.05rem;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .field label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--emerald);
+    }
+
+    .req-star {
+      color: var(--gold-ink);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      min-height: 44px;
+      padding: 0.72rem 0.85rem;
+      background-color: #ffffff;
+      border: 1px solid rgba(18, 61, 48, 0.28);
+      border-radius: 2px;
+      font-size: 1rem;
+      color: var(--charcoal);
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: 2px solid var(--gold);
+      outline-offset: 0;
+      border-color: var(--forest);
+    }
+
+    .field input[aria-invalid="true"],
+    .field select[aria-invalid="true"] {
+      border-color: var(--error);
+    }
+
+    .field-error {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--error);
+      min-height: 0;
+    }
+
+    .form-summary-error {
+      margin-top: 1rem;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--error);
+    }
+
+    .form-submit-row {
+      margin-top: 1.25rem;
+    }
+
+    .form-submit-row .btn {
+      width: 100%;
+    }
+
+    .success-panel h3 {
+      margin: 0 0 0.65rem;
+      font-family: var(--font-serif);
+      font-size: 1.8rem;
+      color: var(--emerald);
+    }
+
+    .brief-box {
+      margin: 1rem 0 1.35rem;
+      padding: 1rem;
+      background-color: var(--beige);
+      border: 1px solid var(--border);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.8rem;
+      line-height: 1.55;
+      white-space: pre-wrap;
+      max-height: 240px;
+      overflow-y: auto;
+    }
+
+    .success-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .success-actions .btn {
+      width: 100%;
+    }
+
+    /* =====================================================================
+       12. CONTACT & FOOTER
+       ===================================================================== */
+    .site-footer {
+      background-color: var(--emerald);
+      color: var(--ivory);
+      padding-block: 3.25rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .footer-logo {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      letter-spacing: 0.16em;
+    }
+
+    .footer-tag {
+      font-size: 0.88rem;
+      color: var(--gold);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      padding-block: 1.25rem;
+      border-top: 1px solid rgba(197, 164, 109, 0.24);
+      border-bottom: 1px solid rgba(197, 164, 109, 0.24);
+      font-size: 0.76rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .footer-links a {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    .footer-legal {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      font-size: 0.84rem;
+      color: rgba(247, 244, 236, 0.82);
+    }
+
+    /* Subtle Reveal */
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+    }
+
+    [data-reveal].is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      [data-reveal] {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .media-frame img {
+        transition: none;
+      }
+    }
+
+    /* =====================================================================
+       TABLET BREAKPOINT (640px+)
+       ===================================================================== */
+    @media (min-width: 640px) {
+      .brand-logo-img {
+        height: 36px;
+        max-width: 175px;
+      }
+
+      .btn-header-cta {
+        padding: 0.6rem 1.05rem;
+        font-size: 0.72rem;
+        letter-spacing: 0.1em;
+      }
+
+      .hero-ctas {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .hero-ctas .btn,
+      .edition-footer .btn,
+      .lush-actions .btn,
+      .success-actions .btn {
+        width: auto;
+      }
+
+      .collections-grid,
+      .benefits-grid,
+      .custom-grid,
+      .lush-grid,
+      .form-fields {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .field-full {
+        grid-column: 1 / -1;
+      }
+
+      .timeline-tabs {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .timeline-tab:last-child {
+        grid-column: auto;
+      }
+
+      .sense-item {
+        grid-template-columns: 6.5rem 1fr;
+        gap: 1rem;
+        align-items: baseline;
+      }
+
+      .ledger-row {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: baseline;
+      }
+
+      .success-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .footer-legal {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    /* =====================================================================
+       DESKTOP BREAKPOINT (960px+ & 1280px+)
+       ===================================================================== */
+    @media (min-width: 960px) {
+      :root {
+        --header-h: 78px;
+      }
+
+      .site-header.is-scrolled {
+        height: 66px;
+      }
+
+      .primary-nav {
+        display: block;
+        margin-left: auto;
+      }
+
+      .nav-list {
+        display: flex;
+        align-items: center;
+        gap: clamp(0.85rem, 1.4vw, 1.6rem);
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .nav-link {
+        position: relative;
+        font-size: 0.74rem;
+        font-weight: 500;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--charcoal);
+        padding-block: 0.5rem;
+        white-space: nowrap;
+      }
+
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0.1rem;
+        height: 1px;
+        background-color: var(--gold);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.28s var(--ease);
+      }
+
+      .nav-link:hover,
+      .nav-link.is-active {
+        color: var(--forest);
+      }
+
+      .nav-link:hover::after,
+      .nav-link.is-active::after {
+        transform: scaleX(1);
+      }
+
+      .menu-toggle,
+      .mobile-drawer {
+        display: none !important;
+      }
+
+      .section-hero {
+        min-height: calc(100svh - var(--header-h));
+        display: flex;
+        align-items: center;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 4.5rem;
+      }
+
+      .ratio-hero {
+        aspect-ratio: 853 / 1024;
+      }
+
+      .section-header-split {
+        grid-template-columns: 1fr 1fr;
+        align-items: end;
+        gap: 3rem;
+      }
+
+      .core-grid,
+      .senses-layout,
+      .split-layout {
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+      }
+
+      .timeline-tabs {
+        grid-template-columns: repeat(7, minmax(0, 1fr));
+      }
+
+      .benefits-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .custom-branded-feature {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .enquiry-grid {
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 4.5rem;
+      }
+    }
+
+    @media (min-width: 1280px) {
+      .hero-grid {
+        gap: 5.5rem;
+      }
+    }
+  </style>
 </head>
 <body>
-  <a class="skip-link" href="#home">Skip to main content</a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- =======================================================================
-       STICKY MINIMALIST LUXURY NAVIGATION BAR
-       ======================================================================= -->
+  <!-- =====================================================================
+       1. HEADER
+       ===================================================================== -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a href="#home" class="brand-mark" aria-label="RUH POD Home">
+      <a href="#hero" class="brand-mark" aria-label="RUH POD Home">
         <img
           src="assets/images/ruh-pod-logo.svg"
-          alt="RUH POD — Wise, the simple."
+          alt="RUH POD"
           class="brand-logo-img"
           width="178"
           height="40"
@@ -81,96 +1522,61 @@
 
       <nav class="primary-nav" aria-label="Primary Navigation">
         <ul class="nav-list">
-          <li><a href="#home" class="nav-link is-active">Home</a></li>
-          <li><a href="#philosophy" class="nav-link">Our Philosophy</a></li>
-
-          <li class="nav-dropdown">
-            <a href="#collections" class="nav-link nav-dropdown-trigger" aria-haspopup="true">
-              The Collections <span class="nav-caret" aria-hidden="true">&#9662;</span>
-            </a>
-            <ul class="dropdown-menu">
-              <li><a href="#core-architecture">The 5-Senses Core Box</a></li>
-              <li><a href="#pod-pause">Pause Pod</a></li>
-              <li><a href="#pod-clarity">Clarity Pod</a></li>
-              <li><a href="#pod-gratitude">Gratitude Pod</a></li>
-              <li><a href="#pod-ai-detox">AI Detox Box</a></li>
-            </ul>
-          </li>
-
-          <li><a href="#experience" class="nav-link">The Experience</a></li>
-
-          <li class="nav-dropdown">
-            <a href="#corporate-gifting" class="nav-link nav-dropdown-trigger" aria-haspopup="true">
-              Corporate Gifting <span class="nav-caret" aria-hidden="true">&#9662;</span>
-            </a>
-            <ul class="dropdown-menu">
-              <li><a href="#corporate-gifting">Why Organisations Choose RUH POD</a></li>
-              <li><a href="#corporate-occasions">Corporate Solutions &amp; Occasions</a></li>
-              <li><a href="#customisation">Customisation &amp; Add-Ons</a></li>
-              <li><a href="#lush-at-jennys">Lush at Jenny’s (Sister Concern)</a></li>
-              <li><a href="assets/ruh-pod-corporate-catalogue.pdf" download>Download Corporate Brochure</a></li>
-            </ul>
-          </li>
-
-          <li><a href="#about" class="nav-link">About Us</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="#philosophy" class="nav-link">Philosophy</a></li>
+          <li><a href="#collections" class="nav-link">Collections</a></li>
+          <li><a href="#experience" class="nav-link">7-Day Experience</a></li>
+          <li><a href="#corporate" class="nav-link">Corporate Gifting</a></li>
+          <li><a href="#lush" class="nav-link">Lush at Jenny’s</a></li>
+          <li><a href="#founder" class="nav-link">Founder</a></li>
+          <li><a href="#enquiry" class="nav-link">Contact</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
-        <a href="#contact" class="btn btn-primary btn-nav-enquiry">Enquire Now</a>
+        <a href="#enquiry" class="btn btn-primary btn-header-cta">Request Proposal</a>
         <button
           type="button"
-          class="nav-toggle"
-          id="nav-toggle"
+          class="menu-toggle"
+          id="menu-toggle"
           aria-expanded="false"
           aria-controls="mobile-drawer"
-          aria-label="Toggle navigation menu"
+          aria-label="Open navigation menu"
         >
-          <span class="nav-toggle-line"></span>
-          <span class="nav-toggle-line"></span>
+          <span class="menu-line" aria-hidden="true"></span>
+          <span class="menu-line" aria-hidden="true"></span>
         </button>
       </div>
     </div>
 
-    <!-- Mobile Navigation Drawer -->
     <div class="mobile-drawer" id="mobile-drawer" hidden>
       <nav aria-label="Mobile Navigation">
         <ul class="mobile-nav-list">
-          <li><a href="#home" class="mobile-nav-link">Home</a></li>
+          <li><a href="#hero" class="mobile-nav-link">Home</a></li>
           <li><a href="#philosophy" class="mobile-nav-link">Our Philosophy</a></li>
-          <li>
-            <a href="#collections" class="mobile-nav-link">The Collections</a>
-            <div class="mobile-sublinks">
-              <a href="#core-architecture" class="mobile-nav-link mobile-sublink">5-Senses Core</a>
-              <a href="#pod-pause" class="mobile-nav-link mobile-sublink">Pause Pod</a>
-              <a href="#pod-clarity" class="mobile-nav-link mobile-sublink">Clarity Pod</a>
-              <a href="#pod-gratitude" class="mobile-nav-link mobile-sublink">Gratitude Pod</a>
-              <a href="#pod-ai-detox" class="mobile-nav-link mobile-sublink">AI Detox Box</a>
-            </div>
-          </li>
+          <li><a href="#collections" class="mobile-nav-link">The Collections</a></li>
+          <li><a href="#core-box" class="mobile-nav-link">The 5-Sensory Core Box</a></li>
           <li><a href="#experience" class="mobile-nav-link">The 7-Day Experience</a></li>
-          <li><a href="#corporate-gifting" class="mobile-nav-link">Corporate Gifting</a></li>
-          <li><a href="#about" class="mobile-nav-link">About Us</a></li>
-          <li><a href="#lush-at-jennys" class="mobile-nav-link">Lush at Jenny’s</a></li>
-          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+          <li><a href="#corporate" class="mobile-nav-link">Corporate Gifting</a></li>
+          <li><a href="#customisation" class="mobile-nav-link">Customisation &amp; Add-Ons</a></li>
+          <li><a href="#lush" class="mobile-nav-link">Lush at Jenny’s</a></li>
+          <li><a href="#founder" class="mobile-nav-link">Founder Story</a></li>
+          <li><a href="#enquiry" class="mobile-nav-link">Request Proposal</a></li>
         </ul>
-        <div class="mobile-drawer-meta">
+        <div class="mobile-drawer-footer">
           <a href="tel:+919481241290" class="num-lining">+91 94812 41290</a>
           <a href="mailto:Ruhpodgifts@gmail.com">Ruhpodgifts@gmail.com</a>
-          <a href="assets/ruh-pod-corporate-catalogue.pdf" class="catalogue-trigger" data-download-name="RUH-POD-Corporate-Brochure.pdf" download>RUH POD Brochure (PDF)</a>
         </div>
       </nav>
     </div>
   </header>
 
-  <main>
-    <!-- =====================================================================
-         SECTION 1 – EDITORIAL HERO
-         ===================================================================== -->
-    <section id="home" class="section-hero">
+  <main id="main-content">
+    <!-- ===================================================================
+         2. HERO
+         =================================================================== -->
+    <section id="hero" class="section section-hero">
       <div class="container hero-grid">
-        <div class="hero-content" data-reveal>
+        <div data-reveal>
           <p class="eyebrow">RUH POD &mdash; Wise, the simple.</p>
           <h1 class="hero-title">
             A Gift Is a Moment.<br />
@@ -179,698 +1585,771 @@
           <p class="hero-lead">
             A thoughtfully curated 7-day, 5-senses experience designed to transform corporate appreciation into something meaningful.
           </p>
-
-          <div class="hero-cta-group">
+          <div class="hero-ctas">
             <a href="#experience" class="btn btn-primary">Explore the Experience</a>
-            <a href="#corporate-gifting" class="btn btn-outline-dark">Discover Corporate Gifting</a>
+            <a href="#corporate" class="btn btn-secondary">Discover Corporate Gifting</a>
           </div>
-
-          <div class="hero-footer-note">
-            <a
-              href="assets/ruh-pod-corporate-catalogue.pdf"
-              class="editorial-link catalogue-trigger"
-              data-download-name="RUH-POD-Corporate-Brochure.pdf"
-              download
-            >
-              <span>Download Corporate Brochure (PDF)</span>
-              <span class="arrow" aria-hidden="true">&#8594;</span>
-            </a>
-          </div>
+          <a
+            href="assets/ruh-pod-corporate-catalogue.pdf"
+            class="text-link"
+            download="RUH-POD-Corporate-Brochure.pdf"
+          >
+            <span>Download Brochure (PDF)</span>
+            <span aria-hidden="true">&#8594;</span>
+          </a>
         </div>
 
-        <div class="hero-media" data-reveal>
-          <figure class="editorial-frame hero-frame">
-            <img
-              src="assets/images/hero-pod.jpg"
-              alt="RUH POD luxury deep forest green and champagne gold corporate gift boxes"
-              class="editorial-img"
-              fetchpriority="high"
-              decoding="async"
-            />
+        <div data-reveal>
+          <figure class="media-frame ratio-hero">
+            <picture>
+              <source
+                type="image/webp"
+                srcset="assets/images/hero-pod-800w.webp 800w, assets/images/hero-pod-1600w.webp 1600w"
+                sizes="(max-width: 959px) 92vw, 44vw"
+              />
+              <img
+                src="assets/images/hero-pod-1600w.jpg"
+                srcset="assets/images/hero-pod-800w.jpg 800w, assets/images/hero-pod-1600w.jpg 1600w"
+                sizes="(max-width: 959px) 92vw, 44vw"
+                alt="RUH POD deep forest green luxury corporate gifting boxes wrapped with champagne gold ribbon and wax-sealed ritual envelopes"
+                width="1600"
+                height="1920"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </picture>
           </figure>
         </div>
       </div>
     </section>
 
-    <!-- =====================================================================
-         SECTION 2 – OUR PHILOSOPHY
-         ===================================================================== -->
+    <!-- ===================================================================
+         3. OUR PHILOSOPHY
+         =================================================================== -->
     <section id="philosophy" class="section section-philosophy">
-      <div class="container">
-        <div class="philosophy-layout" data-reveal>
-          <p class="eyebrow eyebrow-gold">01 &mdash; Our Philosophy</p>
-          <blockquote class="philosophy-quote">
-            “Not just something to receive.<br />Something to experience.”
-          </blockquote>
-          <div class="gold-rule" aria-hidden="true"></div>
-          <p class="philosophy-statement">
-            Most corporate gifts are designed to fill a desk for a day. RUH POD is conceived as a quiet, plug-and-play ritual &mdash; bringing together meaningful tactile objects, five awakened senses, and seven days of guided reflection so appreciation leaves something lasting behind.
-          </p>
-          <p class="philosophy-signature">Wise, the simple.</p>
-        </div>
+      <div class="container philosophy-inner" data-reveal>
+        <p class="eyebrow eyebrow-light">Our Philosophy</p>
+        <blockquote class="philosophy-quote">
+          “Not just something to receive.<br />Something to experience.”
+        </blockquote>
+        <div class="gold-divider" aria-hidden="true"></div>
+        <p class="philosophy-copy">
+          Most corporate gifts are opened and quickly forgotten. RUH POD is crafted as a quiet, plug-and-play ritual &mdash; uniting tangible objects, five awakened senses, and seven days of guided audio reflection so every act of appreciation leaves something enduring behind.
+        </p>
+        <p class="philosophy-sign">Wise, the simple.</p>
       </div>
     </section>
 
-    <!-- =====================================================================
-         SECTION 3 – THE COLLECTIONS (CORE ARCHITECTURE + 4 EDITIONS)
-         ===================================================================== -->
+    <!-- ===================================================================
+         4. THE COLLECTIONS
+         =================================================================== -->
     <section id="collections" class="section section-collections">
       <div class="container">
-        <div class="section-intro-split" data-reveal>
+        <div class="section-header-split" data-reveal>
           <div>
-            <p class="eyebrow">02 &mdash; The Collections</p>
-            <h2 class="section-title">Four editions.<br />One 5-sensory ritual at heart.</h2>
+            <p class="eyebrow">The Collections</p>
+            <h2 class="section-title">Four signature editions.</h2>
           </div>
-          <p class="section-subtitle">
-            Every RUH POD edition is built around the same intact 7-day, 5-senses core box &mdash; ensuring every recipient receives the full physical and guided audio experience, tailored to a distinct organisational moment.
+          <p class="body-copy">
+            Each edition speaks to a distinct moment in organisational life while delivering the full 7-day, 5-senses ritual experience.
           </p>
         </div>
 
-        <!-- Core Architecture Feature -->
-        <div id="core-architecture" class="core-architecture" data-reveal>
-          <figure class="editorial-frame core-frame">
-            <img
-              src="assets/images/pod-1.jpg"
-              alt="Inside the RUH POD 5-senses core box showing wellness tea tin, gold infuser, grounding stone, medallion, truffles, and seven ritual cards"
-              class="editorial-img"
-              decoding="async"
-            />
-          </figure>
+        <div class="collections-grid">
+          <!-- Pause Pod -->
+          <article id="pod-pause" class="edition-card" data-reveal>
+            <figure class="media-frame ratio-3-2">
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="assets/images/pod-2-800w.webp 800w, assets/images/pod-2-1600w.webp 1600w"
+                  sizes="(max-width: 639px) 92vw, 44vw"
+                />
+                <img
+                  src="assets/images/pod-2-1600w.jpg"
+                  srcset="assets/images/pod-2-800w.jpg 800w, assets/images/pod-2-1600w.jpg 1600w"
+                  sizes="(max-width: 639px) 92vw, 44vw"
+                  alt="Pause Pod featuring the 7-Day Journey sealed envelope, Guided Reset Audio QR card, brass Pause disc, and crystal dome"
+                  width="1600"
+                  height="1066"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </figure>
+            <div class="edition-body">
+              <span class="edition-kicker">Edition 01</span>
+              <h3 class="edition-title">Pause Pod</h3>
+              <p class="edition-desc">A moment to slow down and reconnect amidst demanding workdays.</p>
+              <ul class="edition-benefits">
+                <li>Encourages an intentional daily breath away from work pressure</li>
+                <li>Pairs tactile sensory grounding with guided seven-day audio</li>
+                <li>Ready to distribute as a complete plug-and-play ritual</li>
+              </ul>
+              <p class="edition-ideal"><strong>Ideal for:</strong> Busy teams, quarterly appreciation, and wellbeing initiatives.</p>
+              <div class="edition-footer">
+                <button type="button" class="btn btn-secondary pod-enquire-btn" data-edition="Pause Pod">
+                  Enquire
+                </button>
+              </div>
+            </div>
+          </article>
 
-          <div class="core-details">
-            <p class="eyebrow">Inside Every Box</p>
-            <h3 class="subsection-title">The 5-Sensory Core Ritual</h3>
-            <p class="body-paragraph">
-              Every pilot box arrives as a complete plug-and-play gifting experience containing seven curated elements that cannot be omitted, preserving the integrity of the seven-day ritual:
-            </p>
-            <ol class="core-list">
-              <li>A tea tin containing rolled wellness tea leaves for seven servings <em>(Calm &middot; Focus &middot; Restore)</em>.</li>
-              <li>A gold tea strainer on a delicate chain.</li>
-              <li>One smooth natural grounding stone.</li>
-              <li>Seven gold-sealed daily envelopes containing each day’s thought, direction, and audio QR code.</li>
-              <li>One welcome inlet card.</li>
-              <li>One gold lotus medallion charm usable as a pendant, bag charm, or phone charm.</li>
-              <li>Four handcrafted premium truffles.</li>
-            </ol>
-          </div>
+          <!-- Clarity Pod -->
+          <article id="pod-clarity" class="edition-card" data-reveal>
+            <figure class="media-frame ratio-3-2">
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="assets/images/pod-3-800w.webp 800w, assets/images/pod-3-1600w.webp 1600w"
+                  sizes="(max-width: 639px) 92vw, 44vw"
+                />
+                <img
+                  src="assets/images/pod-3-1600w.jpg"
+                  srcset="assets/images/pod-3-800w.jpg 800w, assets/images/pod-3-1600w.jpg 1600w"
+                  sizes="(max-width: 639px) 92vw, 44vw"
+                  alt="Clarity Pod showing deep forest green gold-foiled box, seven sealed envelopes, natural grounding stone, and lotus charm"
+                  width="1600"
+                  height="2402"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </figure>
+            <div class="edition-body">
+              <span class="edition-kicker">Edition 02</span>
+              <h3 class="edition-title">Clarity Pod</h3>
+              <p class="edition-desc">An invitation to reflect and find calm perspective during key transitions.</p>
+              <ul class="edition-benefits">
+                <li>Creates structured mental space for thoughtful decision-making</li>
+                <li>Refined deep forest green and gold executive presentation</li>
+                <li>Includes seven guided reflections recorded by Jenifer</li>
+              </ul>
+              <p class="edition-ideal"><strong>Ideal for:</strong> Leadership transitions, executive retreats, and strategic offsites.</p>
+              <div class="edition-footer">
+                <button type="button" class="btn btn-secondary pod-enquire-btn" data-edition="Clarity Pod">
+                  Enquire
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Gratitude Pod -->
+          <article id="pod-gratitude" class="edition-card" data-reveal>
+            <figure class="media-frame ratio-3-2">
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="assets/images/core-box-800w.webp 800w, assets/images/core-box-1600w.webp 1600w"
+                  sizes="(max-width: 639px) 92vw, 44vw"
+                />
+                <img
+                  src="assets/images/core-box-1600w.jpg"
+                  srcset="assets/images/core-box-800w.jpg 800w, assets/images/core-box-1600w.jpg 1600w"
+                  sizes="(max-width: 639px) 92vw, 44vw"
+                  alt="Gratitude Pod wrapped with satin champagne gold ribbon, lotus charm, and seven wax-sealed daily envelopes"
+                  width="1600"
+                  height="1382"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </figure>
+            <div class="edition-body">
+              <span class="edition-kicker">Edition 03</span>
+              <h3 class="edition-title">Gratitude Pod</h3>
+              <p class="edition-desc">A thoughtful expression of genuine appreciation that endures beyond unboxing.</p>
+              <ul class="edition-benefits">
+                <li>Honours people with an unhurried, personal seven-day ritual</li>
+                <li>Supports optional company branding and custom leadership notes</li>
+                <li>Memorable alternative to conventional corporate hampers</li>
+              </ul>
+              <p class="edition-ideal"><strong>Ideal for:</strong> Dedicated employees, long-standing clients, and milestones.</p>
+              <div class="edition-footer">
+                <button type="button" class="btn btn-secondary pod-enquire-btn" data-edition="Gratitude Pod">
+                  Enquire
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- AI Detox Box -->
+          <article id="pod-ai-detox" class="edition-card" data-reveal>
+            <figure class="media-frame ratio-3-2">
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="assets/images/pod-4-ai-detox-800w.webp 800w, assets/images/pod-4-ai-detox-1600w.webp 1600w"
+                  sizes="(max-width: 639px) 92vw, 44vw"
+                />
+                <img
+                  src="assets/images/pod-4-ai-detox-1600w.jpg"
+                  srcset="assets/images/pod-4-ai-detox-800w.jpg 800w, assets/images/pod-4-ai-detox-1600w.jpg 1600w"
+                  sizes="(max-width: 639px) 92vw, 44vw"
+                  alt="AI Detox Box resting on travertine beside a ceramic cup of golden wellness tea, grounding stone, and sealed daily envelopes"
+                  width="1600"
+                  height="1073"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </figure>
+            <div class="edition-body">
+              <span class="edition-kicker">Edition 04</span>
+              <h3 class="edition-title">AI Detox Box</h3>
+              <p class="edition-desc">A screen-free sensory reset crafted for digital-first individuals and teams.</p>
+              <ul class="edition-benefits">
+                <li>Invites recipients to step away from constant screens and feeds</li>
+                <li>Restores tactile presence through tea, stone, and reflection</li>
+                <li>Brief daily audio guidance requires zero app installations</li>
+              </ul>
+              <p class="edition-ideal"><strong>Ideal for:</strong> Technology teams, product builders, and knowledge workers.</p>
+              <div class="edition-footer">
+                <button type="button" class="btn btn-secondary pod-enquire-btn" data-edition="AI Detox Box">
+                  Enquire
+                </button>
+              </div>
+            </div>
+          </article>
         </div>
 
-        <!-- 4 Pilot Editions -->
-        <div class="collections-grid">
-          <!-- 1. Pause Pod -->
-          <article id="pod-pause" class="collection-card" data-reveal>
-            <div class="collection-media">
+        <p class="collections-shared-note" data-reveal>
+          All four editions share the exact same 5-sensory core box detailed below.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. THE 5-SENSORY CORE BOX
+         =================================================================== -->
+    <section id="core-box" class="section section-core">
+      <div class="container core-grid">
+        <div data-reveal>
+          <figure class="media-frame ratio-3-2">
+            <picture>
+              <source
+                type="image/webp"
+                srcset="assets/images/pod-1-800w.webp 800w, assets/images/pod-1-1600w.webp 1600w"
+                sizes="(max-width: 959px) 92vw, 44vw"
+              />
               <img
-                src="assets/images/pod-2.jpg"
-                alt="Pause Pod — A moment to slow down and reconnect"
-                class="editorial-img"
+                src="assets/images/pod-1-1600w.jpg"
+                srcset="assets/images/pod-1-800w.jpg 800w, assets/images/pod-1-1600w.jpg 1600w"
+                sizes="(max-width: 959px) 92vw, 44vw"
+                alt="Inside the RUH POD 5-Sensory Core Box showing rolled wellness tea tin, gold tea strainer, grounding stone, gold medallion charm, four truffles, and seven daily ritual envelopes"
+                width="1600"
+                height="1066"
+                loading="lazy"
                 decoding="async"
               />
-            </div>
-            <div class="collection-body">
-              <span class="collection-kicker">Edition 01 &middot; 7-Day, 5-Senses Box</span>
-              <h3 class="collection-title">Pause Pod</h3>
-              <p class="collection-desc">
-                A moment to slow down and reconnect. Created to invite busy teams into an intentional breath away from relentless schedules.
-              </p>
+            </picture>
+          </figure>
+        </div>
 
-              <details class="edition-accordion">
-                <summary>Edition Details</summary>
-                <div class="accordion-content">
-                  <p>Contains the complete 5-sensory core box: rolled wellness tea tin (7 servings), gold tea strainer, grounding stone, gold medallion charm, four handcrafted truffles, welcome card, and seven QR-guided daily envelopes with personal audio messages recorded by Jenifer.</p>
-                </div>
-              </details>
-
-              <div class="collection-footer">
-                <button type="button" class="editorial-link-btn pod-enquiry-btn" data-pod-name="Pause Pod">
-                  <span>Enquire About Pause Pod</span>
-                  <span class="arrow" aria-hidden="true">&#8594;</span>
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- 2. Clarity Pod -->
-          <article id="pod-clarity" class="collection-card" data-reveal>
-            <div class="collection-media">
-              <img
-                src="assets/images/pod-1.jpg"
-                alt="Clarity Pod — An opportunity to reflect and find perspective"
-                class="editorial-img"
-                decoding="async"
-              />
-            </div>
-            <div class="collection-body">
-              <span class="collection-kicker">Edition 02 &middot; 7-Day, 5-Senses Box</span>
-              <h3 class="collection-title">Clarity Pod</h3>
-              <p class="collection-desc">
-                An opportunity to reflect and find perspective. Crafted for leadership transitions, executive retreats, and strategic inflection points.
-              </p>
-
-              <details class="edition-accordion">
-                <summary>Edition Details</summary>
-                <div class="accordion-content">
-                  <p>Contains the complete 5-sensory core box: rolled wellness tea tin (7 servings), gold tea strainer, grounding stone, gold medallion charm, four handcrafted truffles, welcome card, and seven QR-guided daily envelopes with personal audio messages recorded by Jenifer.</p>
-                </div>
-              </details>
-
-              <div class="collection-footer">
-                <button type="button" class="editorial-link-btn pod-enquiry-btn" data-pod-name="Clarity Pod">
-                  <span>Enquire About Clarity Pod</span>
-                  <span class="arrow" aria-hidden="true">&#8594;</span>
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- 3. Gratitude Pod -->
-          <article id="pod-gratitude" class="collection-card" data-reveal>
-            <div class="collection-media collection-media-portrait">
-              <img
-                src="assets/images/pod-3.jpg"
-                alt="Gratitude Pod — A thoughtful expression of appreciation"
-                class="editorial-img"
-                decoding="async"
-              />
-            </div>
-            <div class="collection-body">
-              <span class="collection-kicker">Edition 03 &middot; 7-Day, 5-Senses Box</span>
-              <h3 class="collection-title">Gratitude Pod</h3>
-              <p class="collection-desc">
-                A thoughtful expression of appreciation. Designed to honour dedicated employees, long-standing clients, and key organisational milestones.
-              </p>
-
-              <details class="edition-accordion">
-                <summary>Edition Details</summary>
-                <div class="accordion-content">
-                  <p>Contains the complete 5-sensory core box: rolled wellness tea tin (7 servings), gold tea strainer, grounding stone, gold medallion charm, four handcrafted truffles, welcome card, and seven QR-guided daily envelopes with personal audio messages recorded by Jenifer.</p>
-                </div>
-              </details>
-
-              <div class="collection-footer">
-                <button type="button" class="editorial-link-btn pod-enquiry-btn" data-pod-name="Gratitude Pod">
-                  <span>Enquire About Gratitude Pod</span>
-                  <span class="arrow" aria-hidden="true">&#8594;</span>
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- 4. AI Detox Box -->
-          <article id="pod-ai-detox" class="collection-card" data-reveal>
-            <div class="collection-media">
-              <img
-                src="assets/images/hero-pod.jpg"
-                alt="AI Detox Box — A screen-free experience for digital-first individuals"
-                class="editorial-img"
-                decoding="async"
-              />
-            </div>
-            <div class="collection-body">
-              <span class="collection-kicker">Edition 04 &middot; 7-Day, 5-Senses Box</span>
-              <h3 class="collection-title">AI Detox Box</h3>
-              <p class="collection-desc">
-                A screen-free experience for digital-first individuals. Built to help modern technology and knowledge teams unplug and restore sensory presence.
-              </p>
-
-              <details class="edition-accordion">
-                <summary>Edition Details</summary>
-                <div class="accordion-content">
-                  <p>Contains the complete 5-sensory core box: rolled wellness tea tin (7 servings), gold tea strainer, grounding stone, gold medallion charm, four handcrafted truffles, welcome card, and seven QR-guided daily envelopes with personal audio messages recorded by Jenifer.</p>
-                </div>
-              </details>
-
-              <div class="collection-footer">
-                <button type="button" class="editorial-link-btn pod-enquiry-btn" data-pod-name="AI Detox Box">
-                  <span>Enquire About AI Detox Box</span>
-                  <span class="arrow" aria-hidden="true">&#8594;</span>
-                </button>
-              </div>
-            </div>
-          </article>
+        <div data-reveal>
+          <p class="eyebrow">The 5-Sensory Core Box</p>
+          <h2 class="section-title">Seven considered elements inside every box.</h2>
+          <p class="body-copy">
+            The core sensory ritual remains intact across every pilot edition so every recipient experiences all five senses over seven days:
+          </p>
+          <ol class="core-list">
+            <li>Rolled wellness tea tin (7 servings)</li>
+            <li>Gold tea strainer with delicate chain</li>
+            <li>Smooth natural grounding stone</li>
+            <li>Seven gold-sealed daily envelopes with QR audio</li>
+            <li>Welcome card</li>
+            <li>Gold lotus medallion charm</li>
+            <li>Four handcrafted truffles</li>
+          </ol>
         </div>
       </div>
     </section>
 
-    <!-- =====================================================================
-         SECTION 4 – THE 7-DAY, 5-SENSES EXPERIENCE
-         ===================================================================== -->
+    <!-- ===================================================================
+         6. THE 7-DAY EXPERIENCE
+         =================================================================== -->
     <section id="experience" class="section section-experience">
       <div class="container">
-        <div class="section-intro-split" data-reveal>
+        <div class="section-header-split" data-reveal>
           <div>
-            <p class="eyebrow eyebrow-gold">03 &mdash; The 7-Day, 5-Senses Experience</p>
-            <h2 class="section-title">Five senses.<br />Seven days of quiet presence.</h2>
+            <p class="eyebrow eyebrow-light">The 7-Day Experience</p>
+            <h2 class="section-title">Five senses.<br />Seven days of quiet ritual.</h2>
           </div>
-          <p class="section-subtitle">
-            Each day, recipients open a gold-sealed envelope, uncover a simple reflection prompt, and scan its QR code to hear a personal guided audio message recorded by Jenifer.
+          <p class="body-copy">
+            Each day, open a gold-sealed envelope, read the reflection prompt, and listen to Jenifer’s guided audio message &mdash; via the enclosed QR code or directly below on your phone.
           </p>
         </div>
 
-        <!-- Five Senses Storytelling Grid -->
-        <div class="senses-showcase" data-reveal>
-          <figure class="editorial-frame senses-frame">
-            <img
-              src="assets/images/sensory-journey-card.jpg"
-              alt="RUH POD Seven-Day Sensory Journey front and back guide cards"
-              class="editorial-img"
-              decoding="async"
-            />
-          </figure>
-
-          <div class="senses-table">
-            <div class="sense-row">
-              <span class="sense-name">Sight</span>
-              <p class="sense-desc">Discover thoughtful presentation. <span>Notice beauty and restraint in every layered detail.</span></p>
-            </div>
-            <div class="sense-row">
-              <span class="sense-name">Smell</span>
-              <p class="sense-desc">Experience carefully selected aromas. <span>Breathe in the natural fragrance of rolled wellness tea leaves.</span></p>
-            </div>
-            <div class="sense-row">
-              <span class="sense-name">Touch</span>
-              <p class="sense-desc">Reconnect with physical textures. <span>Hold the smooth grounding stone, linen paper, and engraved brass.</span></p>
-            </div>
-            <div class="sense-row">
-              <span class="sense-name">Taste</span>
-              <p class="sense-desc">Enjoy tea and handcrafted treats. <span>Slow down over brewed infusions and artisan truffles.</span></p>
-            </div>
-            <div class="sense-row">
-              <span class="sense-name">Hearing</span>
-              <p class="sense-desc">Listen to guided audio messages. <span>Seven personal recordings by Jenifer &mdash; one for each day.</span></p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Interactive Seven-Day Journey Timeline -->
-        <div class="timeline-block" data-reveal>
-          <div class="timeline-header">
-            <p class="eyebrow eyebrow-gold">Interactive Ritual Timeline</p>
-            <h3 class="subsection-title subsection-title-light">Seven days of envelope, QR audio, and reflection</h3>
-          </div>
-
-          <div class="timeline-track" role="tablist" aria-label="Seven-Day RUH POD Journey">
-            <button type="button" class="timeline-node is-active" data-day="1" role="tab" aria-selected="true">
-              <span class="node-day">Day 01</span>
-              <span class="node-label">Unbox &amp; Pause</span>
-            </button>
-            <button type="button" class="timeline-node" data-day="2" role="tab" aria-selected="false">
-              <span class="node-day">Day 02</span>
-              <span class="node-label">Sight</span>
-            </button>
-            <button type="button" class="timeline-node" data-day="3" role="tab" aria-selected="false">
-              <span class="node-day">Day 03</span>
-              <span class="node-label">Smell</span>
-            </button>
-            <button type="button" class="timeline-node" data-day="4" role="tab" aria-selected="false">
-              <span class="node-day">Day 04</span>
-              <span class="node-label">Touch</span>
-            </button>
-            <button type="button" class="timeline-node" data-day="5" role="tab" aria-selected="false">
-              <span class="node-day">Day 05</span>
-              <span class="node-label">Taste</span>
-            </button>
-            <button type="button" class="timeline-node" data-day="6" role="tab" aria-selected="false">
-              <span class="node-day">Day 06</span>
-              <span class="node-label">Hearing</span>
-            </button>
-            <button type="button" class="timeline-node" data-day="7" role="tab" aria-selected="false">
-              <span class="node-day">Day 07</span>
-              <span class="node-label">Integration</span>
-            </button>
-          </div>
-
-          <div class="timeline-stage" id="timeline-stage" role="tabpanel" aria-live="polite">
-            <div class="stage-meta">
-              <span class="stage-day" id="stage-day">Day 01 &mdash; Unbox &amp; Pause</span>
-              <span class="stage-ritual" id="stage-ritual">Envelope 01 &middot; QR Audio Message by Jenifer</span>
-            </div>
-            <p class="stage-body" id="stage-body">
-              Open the welcome card and unseal the first gold-stamped envelope. Scan the QR code to listen to Jenifer’s opening audio reflection, take a mindful pause away from your desk, and set a calm tone for the week ahead.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================================
-         SECTION 5 – CORPORATE GIFTING & CUSTOMISATION
-         ===================================================================== -->
-    <section id="corporate-gifting" class="section section-corporate">
-      <div class="container">
-        <div class="corporate-intro" data-reveal>
-          <p class="eyebrow">04 &mdash; Corporate Gifting</p>
-          <h2 class="section-title">Why it is built for organisations and teams.</h2>
-          <p class="lead-paragraph corporate-narrative">
-            Designed for <strong>HR leaders, CEOs and founders, corporate procurement teams, leadership teams, client relationship managers, and event organisers</strong>, RUH POD transforms corporate gifting from a transactional obligation into a dignified shared ritual. As a plug-and-play system, every box arrives ready for immediate presentation &mdash; combining tactile quality, Jenifer’s seven-day guided audio experience, custom company branding, and coordinated single-office or multi-address delivery.
-          </p>
-        </div>
-
-        <!-- 7 Corporate Solutions -->
-        <div id="corporate-occasions" class="solutions-editorial-grid" data-reveal>
-          <article class="corp-item">
-            <span class="corp-num">01</span>
-            <h3>Employee Appreciation</h3>
-            <p>Recognise sustained dedication with a restorative seven-day ritual that honours wellbeing rather than fleeting desk clutter.</p>
-          </article>
-          <article class="corp-item">
-            <span class="corp-num">02</span>
-            <h3>Executive Gifting</h3>
-            <p>Refined deep-forest green and champagne gold presentation tailored for board members, C-suite leaders, and advisors.</p>
-          </article>
-          <article class="corp-item">
-            <span class="corp-num">03</span>
-            <h3>Client Appreciation</h3>
-            <p>Strengthen valued client and partner relationships with an experience remembered long after the moment of delivery.</p>
-          </article>
-          <article class="corp-item">
-            <span class="corp-num">04</span>
-            <h3>Employee Wellbeing</h3>
-            <p>Support mental clarity, screen-free pauses, and daily mindfulness across hybrid, remote, and on-site teams.</p>
-          </article>
-          <article class="corp-item">
-            <span class="corp-num">05</span>
-            <h3>Corporate Onboarding</h3>
-            <p>Welcome new hires on Day One with composure, intention, and an unmistakably thoughtful introduction to your culture.</p>
-          </article>
-          <article class="corp-item">
-            <span class="corp-num">06</span>
-            <h3>Conferences &amp; Retreats</h3>
-            <p>Distinctive delegate, speaker, and offsite gifting delivered on schedule for summits, leadership offsites, and milestones.</p>
-          </article>
-          <article class="corp-item corp-item-wide">
-            <div class="corp-wide-inner">
-              <div>
-                <span class="corp-num">07</span>
-                <h3>Custom-Branded Gifting</h3>
-                <p>Co-brand the exterior gift box with your company name, enclose personalised leadership notes, and pair curated culinary or mug add-ons while preserving the 5-sensory core.</p>
-              </div>
-              <a href="#contact" class="btn btn-primary">Request Corporate Proposal</a>
-            </div>
-          </article>
-        </div>
-
-        <!-- Customisation & Add-Ons Showcase -->
-        <div id="customisation" class="customisation-split" data-reveal>
-          <figure class="editorial-frame customisation-frame">
-            <img
-              src="assets/images/customisation-example.jpg"
-              alt="RUH POD gold foil embossed identity and custom corporate branding options"
-              class="editorial-img"
-              decoding="async"
-            />
-          </figure>
-
-          <div class="customisation-accordion-col">
-            <p class="eyebrow">Bespoke Touches</p>
-            <h3 class="subsection-title">Customisation &amp; Curated Add-Ons</h3>
-            <p class="body-paragraph">
-              The 5-sensory ritual inside every box remains constant; around it, we tailor packaging identity, messaging, and add-ons for your organisation.
-            </p>
-
-            <div class="accordion-stack">
-              <details class="lux-accordion" open>
-                <summary>Company Name &amp; Corporate Box Branding</summary>
-                <p>Print your company name or subtle corporate emblem cleanly on the presentation box and welcome sleeves while preserving RUH POD’s quiet luxury aesthetic.</p>
-              </details>
-              <details class="lux-accordion">
-                <summary>Personalised Leadership &amp; Welcome Cards</summary>
-                <p>Custom-printed notes signed by founders, HR leadership, or client relationship directors, tucked inside the box alongside the inlet card.</p>
-              </details>
-              <details class="lux-accordion">
-                <summary>Artisan Truffles, Brownies &amp; Custom Branded Mug</summary>
-                <p>Enhance any corporate pilot or bulk order with extra handcrafted truffles, an additional box of chocolates or artisanal brownies, or a custom company-branded mug paired with the wellness tea ritual.</p>
-              </details>
-              <details class="lux-accordion">
-                <summary>Bulk Fulfilment &amp; Corporate Brochure</summary>
-                <p>Coordinated single-office, event-venue, or multi-address employee distribution. <a href="assets/ruh-pod-corporate-catalogue.pdf" class="inline-link catalogue-trigger" data-download-name="RUH-POD-Corporate-Brochure.pdf" download>Download Corporate Brochure (PDF) &#8594;</a></p>
-              </details>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================================
-         SECTION 6 – FOUNDER & BRAND STORY (ABOUT US)
-         ===================================================================== -->
-    <section id="about" class="section section-about">
-      <div class="container">
-        <div class="founder-grid">
-          <div class="founder-media" data-reveal>
-            <figure class="editorial-frame founder-frame">
+        <div class="senses-layout" data-reveal>
+          <figure class="media-frame ratio-3-2">
+            <picture>
+              <source
+                type="image/webp"
+                srcset="assets/images/sensory-journey-card-800w.webp 800w, assets/images/sensory-journey-card-1600w.webp 1600w"
+                sizes="(max-width: 959px) 92vw, 46vw"
+              />
               <img
-                src="assets/images/corporate-gifting-story.jpg"
-                alt="RUH POD deep forest green box with gold lotus embossing and brass charm"
-                class="editorial-img"
+                src="assets/images/sensory-journey-card-1600w.jpg"
+                srcset="assets/images/sensory-journey-card-800w.jpg 800w, assets/images/sensory-journey-card-1600w.jpg 1600w"
+                sizes="(max-width: 959px) 92vw, 46vw"
+                alt="RUH POD Seven-Day Sensory Journey guide cards outlining Sight, Touch, Taste, Smell, and Hear"
+                width="1600"
+                height="1066"
+                loading="lazy"
                 decoding="async"
               />
-            </figure>
-          </div>
+            </picture>
+          </figure>
 
-          <div class="founder-story" data-reveal>
-            <p class="eyebrow">05 &mdash; Brand Story &amp; Founder</p>
-            <h2 class="section-title">What if appreciation could mean more?</h2>
-            <p class="lead-paragraph">
-              RUH POD was founded by <strong>D. Jenifer Grace</strong> from a simple observation: most corporate gifts are designed merely to be received, quickly unpacked, and forgotten on a shelf.
-            </p>
-            <p class="body-paragraph">
-              Jenifer envisioned an alternative rooted in quiet luxury and emotional resonance &mdash; where meaningful physical objects, calm sensory rituals, and a personal voice guiding each day could turn a corporate gesture into seven unhurried minutes of presence.
-            </p>
-            <p class="body-paragraph">
-              Every detail of RUH POD &mdash; from the rolled tea leaves and grounding stone to the seven personal audio messages recorded by Jenifer herself &mdash; reflects a single conviction: the most thoughtful gifts leave something gentle and enduring behind long after the box is opened.
-            </p>
-
-            <div class="founder-signature-block">
-              <span class="founder-name">D. Jenifer Grace</span>
-              <span class="founder-role">Founder, RUH POD &amp; Lush at Jenny’s</span>
+          <div class="senses-list">
+            <div class="sense-item">
+              <span class="sense-label">Sight</span>
+              <p class="sense-text">Discover thoughtful presentation and notice quiet details.</p>
+            </div>
+            <div class="sense-item">
+              <span class="sense-label">Smell</span>
+              <p class="sense-text">Experience carefully selected aromas from rolled wellness tea leaves.</p>
+            </div>
+            <div class="sense-item">
+              <span class="sense-label">Touch</span>
+              <p class="sense-text">Reconnect with physical textures through stone, brass, and linen card stock.</p>
+            </div>
+            <div class="sense-item">
+              <span class="sense-label">Taste</span>
+              <p class="sense-text">Enjoy freshly steeped tea and four handcrafted artisan truffles.</p>
+            </div>
+            <div class="sense-item">
+              <span class="sense-label">Hearing</span>
+              <p class="sense-text">Listen to seven personal guided audio messages recorded by Jenifer.</p>
             </div>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- =====================================================================
-         SECTION 7 – LUSH AT JENNY'S (SISTER CONCERN)
-         ===================================================================== -->
-    <section id="lush-at-jennys" class="section section-lush">
-      <div class="container">
-        <div class="lush-grid">
-          <div class="lush-content" data-reveal>
-            <p class="eyebrow">06 &mdash; Sister Concern</p>
-            <h2 class="section-title">Lush at Jenny’s</h2>
-            <p class="lush-tagline">Artisan Bakes &middot; Desserts &middot; Celebration Cakes</p>
-            <p class="body-paragraph">
-              Maintaining its own culinary craft while sharing RUH POD’s commitment to thoughtful presentation, <strong>Lush at Jenny’s</strong> serves organisations and celebrations with handcrafted edible gifting &mdash; available independently for bulk corporate orders or paired alongside RUH POD editions.
+        <!-- Interactive Keyboard-Accessible 7-Day Timeline -->
+        <div class="timeline-box" data-reveal>
+          <p class="eyebrow eyebrow-light">Interactive 7-Day Timeline</p>
+          <h3 class="subsection-title" style="color: var(--ivory);">Daily Envelope, QR Code &amp; Guided Audio</h3>
+
+          <div class="timeline-tabs" role="tablist" aria-label="Seven-Day RUH POD Journey">
+            <button type="button" class="timeline-tab is-active" id="tab-day-1" role="tab" aria-selected="true" aria-controls="timeline-panel" data-day="1">
+              <span class="tab-day">Day 01</span>
+              <span class="tab-name">Unbox &amp; Pause</span>
+            </button>
+            <button type="button" class="timeline-tab" id="tab-day-2" role="tab" aria-selected="false" aria-controls="timeline-panel" data-day="2">
+              <span class="tab-day">Day 02</span>
+              <span class="tab-name">Sight</span>
+            </button>
+            <button type="button" class="timeline-tab" id="tab-day-3" role="tab" aria-selected="false" aria-controls="timeline-panel" data-day="3">
+              <span class="tab-day">Day 03</span>
+              <span class="tab-name">Smell</span>
+            </button>
+            <button type="button" class="timeline-tab" id="tab-day-4" role="tab" aria-selected="false" aria-controls="timeline-panel" data-day="4">
+              <span class="tab-day">Day 04</span>
+              <span class="tab-name">Touch</span>
+            </button>
+            <button type="button" class="timeline-tab" id="tab-day-5" role="tab" aria-selected="false" aria-controls="timeline-panel" data-day="5">
+              <span class="tab-day">Day 05</span>
+              <span class="tab-name">Taste</span>
+            </button>
+            <button type="button" class="timeline-tab" id="tab-day-6" role="tab" aria-selected="false" aria-controls="timeline-panel" data-day="6">
+              <span class="tab-day">Day 06</span>
+              <span class="tab-name">Hearing</span>
+            </button>
+            <button type="button" class="timeline-tab" id="tab-day-7" role="tab" aria-selected="false" aria-controls="timeline-panel" data-day="7">
+              <span class="tab-day">Day 07</span>
+              <span class="tab-name">Integration</span>
+            </button>
+          </div>
+
+          <div class="timeline-panel" id="timeline-panel" role="tabpanel" aria-labelledby="tab-day-1" tabindex="0">
+            <h4 class="panel-title" id="panel-title">Day 01 &mdash; Unbox &amp; Pause</h4>
+            <p class="panel-meta" id="panel-meta">Envelope 01 &middot; QR Code &amp; Direct Mobile Audio</p>
+            <p class="panel-copy" id="panel-copy">
+              Unseal the welcome card and Day 01 gold-stamped envelope. Scan the enclosed QR code &mdash; or tap Play Audio below right from your phone &mdash; to hear Jenifer’s opening message and begin seven days of quiet intention.
             </p>
-
-            <div class="lush-offerings-grid">
-              <div class="lush-offering">
-                <h3>Artisan Brownies</h3>
-                <p>Curated corporate brownie boxes handcrafted for team appreciation, festive gifting, and milestone celebrations.</p>
-              </div>
-              <div class="lush-offering">
-                <h3>Premium Truffles</h3>
-                <p>Signature handcrafted truffles featured inside RUH POD sensory boxes and available as extra corporate add-on boxes.</p>
-              </div>
-              <div class="lush-offering">
-                <h3>Celebration Cakes</h3>
-                <p>Custom celebration cakes crafted for company anniversaries, launches, leadership milestones, and office gatherings.</p>
-              </div>
-              <div class="lush-offering">
-                <h3>Corporate Desserts</h3>
-                <p>Tailored bulk dessert assortments curated for executive meetings, conferences, and client hospitality.</p>
-              </div>
-            </div>
-
-            <div class="lush-meta-row">
-              <a
-                href="assets/lush-at-jennys-brochure.pdf"
-                class="btn btn-outline-dark catalogue-trigger"
-                data-download-name="Lush-At-Jennys-Corporate-Brochure.pdf"
-                download
-              >
-                Download Lush at Jenny’s Brochure
-              </a>
-              <button type="button" class="editorial-link-btn lush-enquiry-btn">
-                <span>Bulk &amp; Corporate Dessert Enquiry</span>
-                <span class="arrow" aria-hidden="true">&#8594;</span>
+            <div class="audio-controls">
+              <button type="button" class="btn btn-gold-outline" id="play-audio-btn" aria-pressed="false">
+                Play audio (Day 01)
               </button>
+              <a href="#enquiry" class="text-link" id="audio-direct-link" style="color: var(--ivory); border-bottom-color: var(--gold);">
+                Direct Audio Preview Link
+              </a>
+              <span class="audio-status" id="audio-status" role="status" aria-live="polite"></span>
             </div>
-
-            <div class="lush-credentials">
-              <span>Bulk Orders Email: <a href="mailto:lushatjennybulk@gmail.com">lushatjennybulk@gmail.com</a></span>
-              <span>WhatsApp &amp; Phone: <a href="tel:+919481241290" class="num-lining">+91 94812 41290</a></span>
-              <span>FSSAI Lic. No.: <strong class="num-lining">21226187003910</strong></span>
-            </div>
-          </div>
-
-          <div class="lush-media" data-reveal>
-            <figure class="editorial-frame lush-frame">
-              <img
-                src="assets/images/lush-at-jennys.jpg"
-                alt="Lush at Jenny's — Artisan Bakes, Desserts and Celebration Cakes for Celebrations, Corporate and Bulk"
-                class="editorial-img"
-                decoding="async"
-              />
-            </figure>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- =====================================================================
-         SECTION 8 – CONTACT & CORPORATE ENQUIRY
-         ===================================================================== -->
-    <section id="contact" class="section section-contact">
+    <!-- ===================================================================
+         7. CORPORATE GIFTING
+         =================================================================== -->
+    <section id="corporate" class="section section-corporate">
       <div class="container">
-        <div class="contact-layout">
-          <div class="contact-info" data-reveal>
-            <p class="eyebrow">07 &mdash; Corporate Enquiries</p>
-            <h2 class="section-title">What if your next act of appreciation became more than a gesture?</h2>
-            <p class="body-paragraph">
-              Share your target quantity, timeline, and customisation preferences. Our corporate desk responds directly with pilot options, brochure details, and formal quotations.
+        <div class="section-header-split" data-reveal>
+          <div>
+            <p class="eyebrow">Corporate Gifting</p>
+            <h2 class="section-title">Built for organisations and teams.</h2>
+          </div>
+          <p class="body-copy">
+            Crafted for HR leaders, CEOs, founders, corporate procurement teams, leadership teams, client relationship managers, and event organisers seeking meaningful plug-and-play corporate appreciation.
+          </p>
+        </div>
+
+        <div class="benefits-grid" data-reveal>
+          <article class="benefit-card">
+            <span class="benefit-num">01</span>
+            <h3>Employee Appreciation</h3>
+            <p>Recognise sustained dedication with a calm seven-day experience that leaves a lasting impression.</p>
+          </article>
+          <article class="benefit-card">
+            <span class="benefit-num">02</span>
+            <h3>Executive Gifting</h3>
+            <p>Understated deep forest green and champagne gold presentation tailored for board and C-suite recipients.</p>
+          </article>
+          <article class="benefit-card">
+            <span class="benefit-num">03</span>
+            <h3>Client Appreciation</h3>
+            <p>Strengthen key client and partner relationships through a gift remembered long after delivery.</p>
+          </article>
+          <article class="benefit-card">
+            <span class="benefit-num">04</span>
+            <h3>Employee Wellbeing</h3>
+            <p>Support screen-free pauses, stress resilience, and daily mindfulness across hybrid and on-site teams.</p>
+          </article>
+          <article class="benefit-card">
+            <span class="benefit-num">05</span>
+            <h3>Corporate Onboarding</h3>
+            <p>Welcome new hires on Day One with composure, warmth, and a memorable introduction to your culture.</p>
+          </article>
+          <article class="benefit-card">
+            <span class="benefit-num">06</span>
+            <h3>Conferences &amp; Retreats</h3>
+            <p>Distinctive delegate, speaker, and offsite gifting prepared to schedule for summits and milestones.</p>
+          </article>
+        </div>
+
+        <div class="custom-branded-feature" data-reveal>
+          <div>
+            <p class="eyebrow">Featured Capability</p>
+            <h3>Custom-Branded Gifting</h3>
+            <p>
+              Co-brand exterior boxes with your company name, enclose personalised leadership notes, and pair curated add-ons while preserving RUH POD’s intact 5-sensory core ritual.
             </p>
+          </div>
+          <a href="#enquiry" class="btn btn-primary">Request Proposal</a>
+        </div>
+      </div>
+    </section>
 
-            <div class="contact-ledger">
-              <div class="ledger-row">
-                <span class="ledger-label">Founder</span>
-                <span class="ledger-value">D. Jenifer Grace</span>
-              </div>
-              <div class="ledger-row">
-                <span class="ledger-label">RUH POD Email</span>
-                <a href="mailto:Ruhpodgifts@gmail.com" class="ledger-value ledger-link">Ruhpodgifts@gmail.com</a>
-              </div>
-              <div class="ledger-row">
-                <span class="ledger-label">Lush at Jenny’s Email</span>
-                <a href="mailto:lushatjennybulk@gmail.com" class="ledger-value ledger-link">lushatjennybulk@gmail.com</a>
-              </div>
-              <div class="ledger-row">
-                <span class="ledger-label">Phone &amp; WhatsApp</span>
-                <a href="tel:+919481241290" class="ledger-value ledger-link num-lining">+91 94812 41290</a>
-              </div>
-              <div class="ledger-row">
-                <span class="ledger-label">FSSAI Lic. No.</span>
-                <span class="ledger-value num-lining">21226187003910</span>
-              </div>
+    <!-- ===================================================================
+         8. CUSTOMISATION & ADD-ONS
+         =================================================================== -->
+    <section id="customisation" class="section section-customisation">
+      <div class="container split-layout">
+        <div data-reveal>
+          <figure class="media-frame ratio-3-2">
+            <picture>
+              <source
+                type="image/webp"
+                srcset="assets/images/customisation-example-800w.webp 800w, assets/images/customisation-example-1600w.webp 1600w"
+                sizes="(max-width: 959px) 92vw, 44vw"
+              />
+              <img
+                src="assets/images/customisation-example-1600w.jpg"
+                srcset="assets/images/customisation-example-800w.jpg 800w, assets/images/customisation-example-1600w.jpg 1600w"
+                sizes="(max-width: 959px) 92vw, 44vw"
+                alt="RUH POD gold foil embossed corporate branding and bespoke box finishes"
+                width="1600"
+                height="1066"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </figure>
+        </div>
+
+        <div data-reveal>
+          <p class="eyebrow">Customisation &amp; Add-Ons</p>
+          <h2 class="section-title">Tailored to your organisation.</h2>
+          <p class="body-copy">
+            While the 5-sensory core remains complete inside every box, organisations can customise presentation and pair thoughtful add-ons.
+          </p>
+          <div class="custom-grid">
+            <div class="custom-point">
+              <h3>Company Branding</h3>
+              <p>Print your company name or subtle corporate emblem on the gift box and sleeves.</p>
             </div>
+            <div class="custom-point">
+              <h3>Personalised Leadership Cards</h3>
+              <p>Custom-printed notes from founders, HR heads, or client leaders placed inside each box.</p>
+            </div>
+            <div class="custom-point">
+              <h3>Artisan Truffles &amp; Brownies</h3>
+              <p>Add extra handcrafted truffles, an additional chocolate box, or artisan brownie boxes.</p>
+            </div>
+            <div class="custom-point">
+              <h3>Custom Mug &amp; Bulk Fulfilment</h3>
+              <p>Pair a company-branded mug with the tea ritual and schedule single or multi-address delivery.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            <div class="contact-direct-actions">
-              <a
-                href="https://api.whatsapp.com/send?phone=919481241290&text=Hello%20RUH%20POD%20Team%2C%20I%20would%20like%20to%20enquire%20about%20a%20corporate%20pilot."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-primary"
-              >
-                WhatsApp Corporate Desk
-              </a>
-              <a
-                href="assets/ruh-pod-corporate-catalogue.pdf"
-                class="btn btn-outline-dark catalogue-trigger"
-                data-download-name="RUH-POD-Corporate-Brochure.pdf"
-                download
-              >
-                Corporate Brochure PDF
-              </a>
+    <!-- ===================================================================
+         9. LUSH AT JENNY'S
+         =================================================================== -->
+    <section id="lush" class="section section-lush">
+      <div class="container split-layout">
+        <div data-reveal>
+          <p class="eyebrow">Sister Concern</p>
+          <h2 class="section-title">Lush at Jenny’s</h2>
+          <p class="lush-tagline">Artisan Bakes &middot; Desserts &middot; Celebration Cakes</p>
+          <p class="body-copy">
+            Our dedicated culinary house crafting handcrafted edible gifting for celebrations, corporate hospitality, and bulk orders &mdash; available standalone or paired with RUH POD boxes.
+          </p>
+          <div class="lush-grid">
+            <div class="lush-item">
+              <h3>Artisan Brownies</h3>
+              <p>Rich, handcrafted corporate brownie boxes for team appreciation and festive gifting.</p>
+            </div>
+            <div class="lush-item">
+              <h3>Premium Truffles</h3>
+              <p>Signature handcrafted truffles featured in RUH POD boxes and bulk add-on orders.</p>
+            </div>
+            <div class="lush-item">
+              <h3>Celebration Cakes</h3>
+              <p>Custom celebration cakes for company anniversaries, product launches, and milestones.</p>
+            </div>
+            <div class="lush-item">
+              <h3>Corporate Desserts</h3>
+              <p>Curated dessert assortments prepared for conferences, meetings, and client events.</p>
             </div>
           </div>
 
-          <div class="contact-form-wrap" data-reveal>
-            <form id="corporate-enquiry-form" class="enquiry-form" novalidate>
-              <div class="form-grid">
-                <div class="form-field form-field-full">
-                  <label for="field-brand">Enquiry For <span aria-hidden="true">*</span></label>
-                  <select id="field-brand" name="brand" required>
-                    <option value="RUH POD">RUH POD &mdash; Corporate Gifting Pods (7-Day, 5-Senses)</option>
-                    <option value="Lush at Jenny's">Lush at Jenny’s &mdash; Artisan Brownies, Truffles, Cakes &amp; Bulk</option>
-                    <option value="Combined">Combined &mdash; RUH POD + Lush at Jenny’s Add-Ons</option>
-                  </select>
-                </div>
+          <div class="lush-actions">
+            <a
+              href="assets/lush-at-jennys-brochure.pdf"
+              class="btn btn-secondary"
+              download="Lush-At-Jennys-Corporate-Brochure.pdf"
+            >
+              Download Lush at Jenny’s Brochure (PDF)
+            </a>
+            <button type="button" class="btn btn-primary" id="lush-enquire-btn">
+              Enquire for Bulk Orders
+            </button>
+          </div>
 
-                <div class="form-field">
-                  <label for="field-name">Full Name <span aria-hidden="true">*</span></label>
-                  <input type="text" id="field-name" name="name" required autocomplete="name" placeholder="Your full name" />
-                </div>
+          <div class="lush-contact-note">
+            <span>Bulk Email: <a href="mailto:lushatjennybulk@gmail.com">lushatjennybulk@gmail.com</a></span>
+            <span>Phone &amp; WhatsApp: <a href="tel:+919481241290" class="num-lining">+91 94812 41290</a></span>
+          </div>
+        </div>
 
-                <div class="form-field">
-                  <label for="field-company">Company Name <span aria-hidden="true">*</span></label>
-                  <input type="text" id="field-company" name="company" required autocomplete="organization" placeholder="Organisation name" />
-                </div>
+        <div data-reveal>
+          <figure class="media-frame ratio-3-2">
+            <picture>
+              <source
+                type="image/webp"
+                srcset="assets/images/lush-at-jennys-800w.webp 800w, assets/images/lush-at-jennys-1600w.webp 1600w"
+                sizes="(max-width: 959px) 92vw, 44vw"
+              />
+              <img
+                src="assets/images/lush-at-jennys-1600w.jpg"
+                srcset="assets/images/lush-at-jennys-800w.jpg 800w, assets/images/lush-at-jennys-1600w.jpg 1600w"
+                sizes="(max-width: 959px) 92vw, 44vw"
+                alt="Lush at Jenny's deep forest green and gold luxury cards showcasing artisan bakes, desserts, and celebration cakes"
+                width="1600"
+                height="1073"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </figure>
+        </div>
+      </div>
+    </section>
 
-                <div class="form-field">
-                  <label for="field-designation">Designation <span aria-hidden="true">*</span></label>
-                  <input type="text" id="field-designation" name="designation" required autocomplete="organization-title" placeholder="e.g. Head of HR / Procurement" />
-                </div>
+    <!-- ===================================================================
+         10. FOUNDER STORY
+         =================================================================== -->
+    <section id="founder" class="section section-founder">
+      <div class="container split-layout">
+        <div data-reveal>
+          <figure class="media-frame ratio-1-1">
+            <picture>
+              <source
+                type="image/webp"
+                srcset="assets/images/corporate-gifting-story-800w.webp 800w, assets/images/corporate-gifting-story-1600w.webp 1600w"
+                sizes="(max-width: 959px) 92vw, 42vw"
+              />
+              <img
+                src="assets/images/corporate-gifting-story-1600w.jpg"
+                srcset="assets/images/corporate-gifting-story-800w.jpg 800w, assets/images/corporate-gifting-story-1600w.jpg 1600w"
+                sizes="(max-width: 959px) 92vw, 42vw"
+                alt="RUH POD story card explaining how Ruh Pod is designed to be experienced rather than merely received"
+                width="1600"
+                height="1600"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </figure>
+        </div>
 
-                <div class="form-field">
-                  <label for="field-email">Business Email <span aria-hidden="true">*</span></label>
-                  <input type="email" id="field-email" name="email" required autocomplete="email" placeholder="name@company.com" />
-                </div>
+        <div data-reveal>
+          <p class="eyebrow">Founder Story</p>
+          <h2 class="section-title">Quiet intention behind every gift.</h2>
+          <p class="lead-copy">
+            <strong>D. Jenifer Grace</strong> founded RUH POD and Lush at Jenny’s with a heartfelt conviction: appreciation in the workplace deserves more than an ordinary item placed on a desk.
+          </p>
+          <p class="body-copy">
+            Inspired by the power of small, unhurried daily pauses, Jenifer brought together sensory keepsakes, handcrafted treats, and seven personal audio messages recorded in her own voice &mdash; creating corporate gifts that invite people to slow down, reflect, and feel genuinely valued.
+          </p>
+          <div class="founder-sig">
+            <span class="founder-name">D. Jenifer Grace</span>
+            <span class="founder-role">Founder, RUH POD &amp; Lush at Jenny’s</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-                <div class="form-field">
-                  <label for="field-phone">Phone Number <span aria-hidden="true">*</span></label>
-                  <input type="tel" id="field-phone" name="phone" required autocomplete="tel" placeholder="+91 94812 41290" />
-                </div>
+    <!-- ===================================================================
+         11. ENQUIRY FORM
+         =================================================================== -->
+    <section id="enquiry" class="section section-enquiry">
+      <div class="container enquiry-grid">
+        <div data-reveal>
+          <p class="eyebrow">Corporate Enquiries</p>
+          <h2 class="section-title">Request a corporate proposal.</h2>
+          <p class="body-copy">
+            Share your requirements below and our corporate desk will respond with tailored edition recommendations and timelines.
+          </p>
+          <p class="pricing-note">Pricing shared on request &mdash; tailored to quantity and customisation.</p>
 
-                <div class="form-field">
-                  <label for="field-quantity">Quantity Required <span aria-hidden="true">*</span></label>
-                  <input type="text" id="field-quantity" name="quantity" required placeholder="e.g. 50, 150, 500+ boxes" />
-                </div>
+          <div class="contact-ledger">
+            <div class="ledger-row">
+              <span class="ledger-label">RUH POD Email</span>
+              <a href="mailto:Ruhpodgifts@gmail.com" class="ledger-val ledger-link">Ruhpodgifts@gmail.com</a>
+            </div>
+            <div class="ledger-row">
+              <span class="ledger-label">Lush at Jenny’s Email</span>
+              <a href="mailto:lushatjennybulk@gmail.com" class="ledger-val ledger-link">lushatjennybulk@gmail.com</a>
+            </div>
+            <div class="ledger-row">
+              <span class="ledger-label">Phone &amp; WhatsApp</span>
+              <a href="tel:+919481241290" class="ledger-val ledger-link num-lining">+91 94812 41290</a>
+            </div>
+            <div class="ledger-row">
+              <span class="ledger-label">FSSAI Lic. No.</span>
+              <span class="ledger-val num-lining">21226187003910</span>
+            </div>
+          </div>
 
-                <div class="form-field">
-                  <label for="field-budget">Budget</label>
-                  <input type="text" id="field-budget" name="budget" placeholder="Per-box or total budget range" />
-                </div>
+          <a
+            href="https://api.whatsapp.com/send?phone=919481241290&text=Hello%20RUH%20POD%20Team%2C%20I%20would%20like%20to%20enquire%20about%20corporate%20gifting."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            Chat on WhatsApp
+          </a>
+        </div>
 
-                <div class="form-field">
-                  <label for="field-delivery">Expected Delivery Date</label>
-                  <input type="date" id="field-delivery" name="deliveryDate" />
-                </div>
-
-                <div class="form-field form-field-full">
-                  <label for="field-customisation">Customisation Requirements</label>
-                  <input
-                    type="text"
-                    id="field-customisation"
-                    name="customisation"
-                    placeholder="Company name on box, custom mug, extra truffles/brownies, personalised message..."
-                  />
-                </div>
-
-                <div class="form-field form-field-full">
-                  <label for="field-message">Additional Message</label>
-                  <textarea
-                    id="field-message"
-                    name="message"
-                    rows="4"
-                    placeholder="Share preferred edition (Pause, Clarity, Gratitude, or AI Detox Box), occasion, or dispatch details."
-                  ></textarea>
-                </div>
+        <div class="form-card" data-reveal>
+          <form id="corporate-enquiry-form" novalidate>
+            <div class="form-fields">
+              <div class="field field-full">
+                <label for="f-type">Enquiry Type <span class="req-star" aria-hidden="true">*</span></label>
+                <select id="f-type" name="enquiryType" required aria-describedby="err-type">
+                  <option value="RUH POD">RUH POD &mdash; 7-Day, 5-Senses Corporate Gifting</option>
+                  <option value="Lush at Jenny's">Lush at Jenny’s &mdash; Artisan Brownies, Truffles &amp; Cakes</option>
+                  <option value="Combined">Combined &mdash; RUH POD + Lush at Jenny’s Add-Ons</option>
+                </select>
+                <p class="field-error" id="err-type" aria-live="polite"></p>
               </div>
 
-              <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
-
-              <div class="form-actions">
-                <button type="submit" class="btn btn-primary btn-submit">
-                  Prepare Corporate Enquiry
-                </button>
+              <div class="field">
+                <label for="f-name">Full Name <span class="req-star" aria-hidden="true">*</span></label>
+                <input type="text" id="f-name" name="fullName" required autocomplete="name" aria-describedby="err-name" placeholder="Your full name" />
+                <p class="field-error" id="err-name" aria-live="polite"></p>
               </div>
-              <p class="form-footnote">
-                Submitting validates your brief and prepares a formatted dispatch for Email or WhatsApp &mdash; no data is stored externally.
-              </p>
-            </form>
 
-            <!-- Formatted Brief Handoff (Zero fake submission claims) -->
-            <div class="enquiry-confirmation" id="enquiry-confirmation" hidden>
-              <h3>Your enquiry brief is ready to send.</h3>
-              <p id="confirmation-summary"></p>
-              <pre class="confirmation-preview" id="confirmation-preview"></pre>
-              <div class="confirmation-actions">
-                <a href="#" id="confirm-email-btn" class="btn btn-primary">Send via Email</a>
-                <a href="#" id="confirm-whatsapp-btn" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">Send via WhatsApp</a>
-                <button type="button" id="copy-brief-btn" class="btn btn-outline-dark">Copy Brief</button>
-                <button type="button" id="reset-form-btn" class="btn btn-outline-dark">Edit Details</button>
+              <div class="field">
+                <label for="f-company">Company Name <span class="req-star" aria-hidden="true">*</span></label>
+                <input type="text" id="f-company" name="companyName" required autocomplete="organization" aria-describedby="err-company" placeholder="Organisation name" />
+                <p class="field-error" id="err-company" aria-live="polite"></p>
               </div>
+
+              <div class="field">
+                <label for="f-designation">Designation <span class="req-star" aria-hidden="true">*</span></label>
+                <input type="text" id="f-designation" name="designation" required autocomplete="organization-title" aria-describedby="err-designation" placeholder="e.g. Head of People / Procurement" />
+                <p class="field-error" id="err-designation" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="f-email">Business Email <span class="req-star" aria-hidden="true">*</span></label>
+                <input type="email" id="f-email" name="businessEmail" required autocomplete="email" aria-describedby="err-email" placeholder="name@company.com" />
+                <p class="field-error" id="err-email" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="f-phone">Phone <span class="req-star" aria-hidden="true">*</span></label>
+                <input type="tel" id="f-phone" name="phone" required autocomplete="tel" aria-describedby="err-phone" placeholder="+91 94812 41290" />
+                <p class="field-error" id="err-phone" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="f-qty">Quantity Required <span class="req-star" aria-hidden="true">*</span></label>
+                <input type="text" id="f-qty" name="quantity" required aria-describedby="err-qty" placeholder="e.g. 50, 150, 500+ boxes" />
+                <p class="field-error" id="err-qty" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="f-budget">Budget</label>
+                <select id="f-budget" name="budget">
+                  <option value="Not sure yet">Not sure yet</option>
+                  <option value="Under INR 1,500 per box">Under INR 1,500 per box</option>
+                  <option value="INR 1,500 - 2,500 per box">INR 1,500 &ndash; 2,500 per box</option>
+                  <option value="INR 2,500 - 4,000 per box">INR 2,500 &ndash; 4,000 per box</option>
+                  <option value="INR 4,000+ per box">INR 4,000+ per box (Executive)</option>
+                  <option value="Custom Bulk Budget">Custom Bulk Budget</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="f-date">Expected Delivery Date</label>
+                <input type="date" id="f-date" name="deliveryDate" />
+              </div>
+
+              <div class="field field-full">
+                <label for="f-custom">Customisation Requirements</label>
+                <input type="text" id="f-custom" name="customisation" placeholder="Company name on box, custom mug, extra truffles/brownies, leadership card..." />
+              </div>
+
+              <div class="field field-full">
+                <label for="f-msg">Message</label>
+                <textarea id="f-msg" name="message" rows="4" placeholder="Share preferred edition, occasion, or multi-address delivery requirements."></textarea>
+              </div>
+            </div>
+
+            <div class="form-summary-error" id="form-summary-error" role="alert" aria-live="assertive"></div>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn btn-primary">Submit Corporate Enquiry</button>
+            </div>
+          </form>
+
+          <div class="success-panel" id="success-panel" hidden>
+            <h3>Your enquiry brief is ready.</h3>
+            <p class="body-copy" id="success-desc"></p>
+            <pre class="brief-box" id="brief-box"></pre>
+            <div class="success-actions">
+              <a href="#" id="send-email-btn" class="btn btn-primary">Send via Email</a>
+              <a href="#" id="send-wa-btn" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Send via WhatsApp</a>
+              <button type="button" id="copy-brief-btn" class="btn btn-secondary">Copy Brief</button>
+              <button type="button" id="edit-brief-btn" class="btn btn-secondary">Edit Details</button>
             </div>
           </div>
         </div>
@@ -878,44 +2357,458 @@
     </section>
   </main>
 
-  <!-- =======================================================================
-       FOOTER
-       ======================================================================= -->
+  <!-- =====================================================================
+       12. CONTACT & FOOTER
+       ===================================================================== -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <span class="footer-logo">RUH POD</span>
-          <span class="footer-tagline">Wise, the simple. &mdash; A 7-Day, 5-Senses Corporate Experience</span>
-        </div>
-
-        <div class="footer-contact">
-          <a href="mailto:Ruhpodgifts@gmail.com">Ruhpodgifts@gmail.com</a>
-          <a href="mailto:lushatjennybulk@gmail.com">lushatjennybulk@gmail.com</a>
-          <a href="tel:+919481241290" class="num-lining">+91 94812 41290</a>
-        </div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="footer-logo">RUH POD</span>
+        <span class="footer-tag">Wise, the simple. &mdash; Luxury Corporate Gifting &amp; 7-Day Experience</span>
       </div>
 
-      <nav class="footer-nav" aria-label="Footer Navigation">
-        <a href="#home">Home</a>
-        <a href="#philosophy">Our Philosophy</a>
-        <a href="#collections">The Collections</a>
-        <a href="#experience">The Experience</a>
-        <a href="#corporate-gifting">Corporate Gifting</a>
-        <a href="#about">About Us</a>
-        <a href="#lush-at-jennys">Lush at Jenny’s</a>
-        <a href="#contact">Contact</a>
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="#hero">Home</a>
+        <a href="#philosophy">Philosophy</a>
+        <a href="#collections">Collections</a>
+        <a href="#core-box">Core Box</a>
+        <a href="#experience">7-Day Experience</a>
+        <a href="#corporate">Corporate Gifting</a>
+        <a href="#customisation">Customisation</a>
+        <a href="#lush">Lush at Jenny’s</a>
+        <a href="#founder">Founder</a>
+        <a href="#enquiry">Enquiry</a>
       </nav>
 
-      <div class="footer-bottom">
-        <span>&copy; <span id="current-year">2026</span> RUH POD &amp; Lush at Jenny’s &middot; Founded by D. Jenifer Grace.</span>
-        <span>FSSAI Lic. No. <span class="num-lining">21226187003910</span></span>
+      <div class="footer-legal">
+        <span>
+          <a href="mailto:Ruhpodgifts@gmail.com">Ruhpodgifts@gmail.com</a> &middot;
+          <a href="mailto:lushatjennybulk@gmail.com">lushatjennybulk@gmail.com</a> &middot;
+          <a href="tel:+919481241290" class="num-lining">+91 94812 41290</a> &middot;
+          <a href="https://api.whatsapp.com/send?phone=919481241290" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </span>
+        <span>FSSAI Lic. No. <span class="num-lining">21226187003910</span> &middot; &copy; 2026 RUH POD &amp; Lush at Jenny’s</span>
       </div>
     </div>
   </footer>
 
-  <div class="toast-notice" id="toast-notice" role="status" aria-live="polite" hidden></div>
+  <!-- Deferred Inline JavaScript -->
+  <script>
+    (function () {
+      "use strict";
 
-  <script src="script.js"></script>
+      /* SET FORM SUBMISSION ENDPOINT HERE (e.g., Formspree / Netlify / backend API URL).
+         Leave empty to hand off formatted enquiries via Email and WhatsApp directly. */
+      const FORM_SUBMISSION_ENDPOINT = "";
+
+      const CONFIG = {
+        ruhEmail: "Ruhpodgifts@gmail.com",
+        lushEmail: "lushatjennybulk@gmail.com",
+        whatsappBase: "https://api.whatsapp.com/send?phone=919481241290"
+      };
+
+      /* 1. Sticky Header Shrinking & Mobile Drawer */
+      const header = document.getElementById("site-header");
+      const menuBtn = document.getElementById("menu-toggle");
+      const drawer = document.getElementById("mobile-drawer");
+      const mobileLinks = document.querySelectorAll(".mobile-nav-link");
+      const desktopLinks = document.querySelectorAll(".primary-nav .nav-link");
+
+      const syncHeaderScroll = () => {
+        if (header) header.classList.toggle("is-scrolled", window.scrollY > 24);
+      };
+      window.addEventListener("scroll", syncHeaderScroll, { passive: true });
+      syncHeaderScroll();
+
+      const setDrawer = (open) => {
+        if (!menuBtn || !drawer) return;
+        menuBtn.setAttribute("aria-expanded", String(open));
+        menuBtn.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+        drawer.hidden = !open;
+        document.body.style.overflow = open ? "hidden" : "";
+      };
+
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener("click", () => {
+          setDrawer(menuBtn.getAttribute("aria-expanded") !== "true");
+        });
+        mobileLinks.forEach((link) => link.addEventListener("click", () => setDrawer(false)));
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && menuBtn.getAttribute("aria-expanded") === "true") {
+            setDrawer(false);
+            menuBtn.focus();
+          }
+        });
+      }
+
+      /* Active Section Indicator */
+      const sections = document.querySelectorAll("main section[id]");
+      if ("IntersectionObserver" in window && sections.length && desktopLinks.length) {
+        const navObs = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              const id = entry.target.getAttribute("id");
+              desktopLinks.forEach((l) => l.classList.toggle("is-active", l.getAttribute("href") === "#" + id));
+            });
+          },
+          { rootMargin: "-35% 0px -55% 0px", threshold: 0 }
+        );
+        sections.forEach((s) => navObs.observe(s));
+      }
+
+      /* 2. Restrained Scroll Reveal (with deep-hash support) */
+      const revealEls = document.querySelectorAll("[data-reveal]");
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reducedMotion || !("IntersectionObserver" in window)) {
+        revealEls.forEach((el) => el.classList.add("is-visible"));
+      } else {
+        const revealVisibleAndAbove = () => {
+          const thresholdY = window.innerHeight * 1.05;
+          revealEls.forEach((el) => {
+            if (!el.classList.contains("is-visible") && el.getBoundingClientRect().top <= thresholdY) {
+              el.classList.add("is-visible");
+            }
+          });
+          if (window.location.hash) {
+            const target = document.querySelector(window.location.hash);
+            if (target) {
+              if (target.hasAttribute("data-reveal")) target.classList.add("is-visible");
+              target.querySelectorAll("[data-reveal]").forEach((c) => c.classList.add("is-visible"));
+              const parentReveal = target.closest("[data-reveal]");
+              if (parentReveal) parentReveal.classList.add("is-visible");
+            }
+          }
+        };
+        const revObs = new IntersectionObserver(
+          (entries, obs) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.04 }
+        );
+        revealEls.forEach((el) => revObs.observe(el));
+        window.addEventListener("scroll", revealVisibleAndAbove, { passive: true });
+        window.addEventListener("hashchange", () => setTimeout(revealVisibleAndAbove, 60));
+        window.addEventListener("load", () => setTimeout(revealVisibleAndAbove, 80));
+        revealVisibleAndAbove();
+      }
+
+      /* 3. Interactive 7-Day Timeline + Keyboard Navigation + Daily Audio Player */
+      /* REPLACE WITH REAL AUDIO FILE URLs WHEN SUPPLIED (e.g. "assets/audio/day-01.mp3") */
+      const DAYS_DATA = {
+        "1": {
+          title: "Day 01 — Unbox & Pause",
+          meta: "Envelope 01 · QR Code & Direct Mobile Audio",
+          copy: "Unseal the welcome card and Day 01 gold-stamped envelope. Scan the enclosed QR code — or tap Play Audio below right from your phone — to hear Jenifer’s opening message and begin seven days of quiet intention.",
+          audioUrl: "" /* e.g. "assets/audio/day-01.mp3" */
+        },
+        "2": {
+          title: "Day 02 — Sight",
+          meta: "Envelope 02 · QR Code & Direct Mobile Audio",
+          copy: "Discover thoughtful presentation. Unseal Day 02’s envelope, observe the deliberate craft and quiet restraint of your box, and listen to Jenifer’s reflection on noticing beauty in the ordinary.",
+          audioUrl: "" /* e.g. "assets/audio/day-02.mp3" */
+        },
+        "3": {
+          title: "Day 03 — Smell",
+          meta: "Envelope 03 · QR Code & Direct Mobile Audio",
+          copy: "Experience carefully selected aromas. Open the wellness tea tin, breathe in the natural fragrance of rolled tea leaves before steeping, and listen to Day 03’s guided audio pause.",
+          audioUrl: "" /* e.g. "assets/audio/day-03.mp3" */
+        },
+        "4": {
+          title: "Day 04 — Touch",
+          meta: "Envelope 04 · QR Code & Direct Mobile Audio",
+          copy: "Reconnect with physical textures. Hold the smooth natural grounding stone, linen card stock, and engraved lotus medallion while listening to Jenifer guide you back to tactile presence.",
+          audioUrl: "" /* e.g. "assets/audio/day-04.mp3" */
+        },
+        "5": {
+          title: "Day 05 — Taste",
+          meta: "Envelope 05 · QR Code & Direct Mobile Audio",
+          copy: "Enjoy tea and handcrafted treats. Steep a fresh infusion using the gold tea strainer, savour an artisan truffle unhurriedly, and reflect with Day 05’s audio recording.",
+          audioUrl: "" /* e.g. "assets/audio/day-05.mp3" */
+        },
+        "6": {
+          title: "Day 06 — Hearing",
+          meta: "Envelope 06 · QR Code & Direct Mobile Audio",
+          copy: "Listen to guided audio messages. Step back from constant digital noise and spend a few calm minutes listening within and around you.",
+          audioUrl: "" /* e.g. "assets/audio/day-06.mp3" */
+        },
+        "7": {
+          title: "Day 07 — Integration",
+          meta: "Envelope 07 · QR Code & Direct Mobile Audio",
+          copy: "Carry one meaningful thought into action. Close your seven-day ritual with the final envelope and guided message — leaving behind lasting clarity and tactile keepsakes.",
+          audioUrl: "" /* e.g. "assets/audio/day-07.mp3" */
+        }
+      };
+
+      const tabs = Array.from(document.querySelectorAll(".timeline-tab[data-day]"));
+      const panel = document.getElementById("timeline-panel");
+      const pTitle = document.getElementById("panel-title");
+      const pMeta = document.getElementById("panel-meta");
+      const pCopy = document.getElementById("panel-copy");
+      const playBtn = document.getElementById("play-audio-btn");
+      const audioLink = document.getElementById("audio-direct-link");
+      const audioStatus = document.getElementById("audio-status");
+
+      let currentDay = "1";
+      let activeAudio = null;
+
+      const stopAudio = () => {
+        if (activeAudio) {
+          activeAudio.pause();
+          activeAudio = null;
+        }
+        if (playBtn) {
+          playBtn.setAttribute("aria-pressed", "false");
+          playBtn.textContent = `Play audio (Day 0${currentDay})`;
+        }
+      };
+
+      const selectDay = (day, moveFocus) => {
+        const entry = DAYS_DATA[day];
+        if (!entry) return;
+        currentDay = day;
+        stopAudio();
+
+        tabs.forEach((tab) => {
+          const isMatch = tab.getAttribute("data-day") === day;
+          tab.classList.toggle("is-active", isMatch);
+          tab.setAttribute("aria-selected", String(isMatch));
+          tab.setAttribute("tabindex", isMatch ? "0" : "-1");
+          if (isMatch) {
+            if (panel) panel.setAttribute("aria-labelledby", tab.id);
+            if (moveFocus) tab.focus();
+          }
+        });
+
+        if (pTitle) pTitle.textContent = entry.title;
+        if (pMeta) pMeta.textContent = entry.meta;
+        if (pCopy) pCopy.textContent = entry.copy;
+        if (audioStatus) audioStatus.textContent = "";
+        if (audioLink) {
+          audioLink.href = entry.audioUrl || "#enquiry";
+          audioLink.textContent = entry.audioUrl ? `Open Day 0${day} Audio` : "Request Audio Sample";
+        }
+      };
+
+      tabs.forEach((tab, idx) => {
+        tab.setAttribute("tabindex", idx === 0 ? "0" : "-1");
+        tab.addEventListener("click", () => selectDay(tab.getAttribute("data-day"), false));
+        tab.addEventListener("keydown", (e) => {
+          let nextIdx = null;
+          if (e.key === "ArrowRight") nextIdx = (idx + 1) % tabs.length;
+          else if (e.key === "ArrowLeft") nextIdx = (idx - 1 + tabs.length) % tabs.length;
+          else if (e.key === "Home") nextIdx = 0;
+          else if (e.key === "End") nextIdx = tabs.length - 1;
+          if (nextIdx !== null) {
+            e.preventDefault();
+            selectDay(tabs[nextIdx].getAttribute("data-day"), true);
+          }
+        });
+      });
+
+      if (playBtn) {
+        playBtn.addEventListener("click", () => {
+          const entry = DAYS_DATA[currentDay];
+          if (!entry) return;
+
+          if (playBtn.getAttribute("aria-pressed") === "true") {
+            stopAudio();
+            if (audioStatus) audioStatus.textContent = "Playback paused.";
+            return;
+          }
+
+          if (entry.audioUrl) {
+            activeAudio = new Audio(entry.audioUrl);
+            activeAudio.play().then(() => {
+              playBtn.setAttribute("aria-pressed", "true");
+              playBtn.textContent = `Pause audio (Day 0${currentDay})`;
+              if (audioStatus) audioStatus.textContent = `Playing Day 0${currentDay} guided audio.`;
+            }).catch(() => {
+              if (audioStatus) audioStatus.textContent = "Audio file unavailable. Contact Ruhpodgifts@gmail.com for sample access.";
+            });
+            activeAudio.addEventListener("ended", stopAudio);
+          } else {
+            /* Gentle placeholder feedback until real MP3 URLs are added to DAYS_DATA */
+            if (audioStatus) {
+              audioStatus.textContent = `Day 0${currentDay} audio message recorded by Jenifer is delivered via the enclosed box QR link (audio file URL pending upload).`;
+            }
+          }
+        });
+      }
+
+      /* 4. Collection & Lush Pre-fill */
+      const prefillEnquiry = (typeVal, msgText) => {
+        const typeSelect = document.getElementById("f-type");
+        const msgBox = document.getElementById("f-msg");
+        const nameInput = document.getElementById("f-name");
+        const enquirySection = document.getElementById("enquiry");
+
+        if (typeSelect) typeSelect.value = typeVal;
+        if (msgBox && msgText && !msgBox.value.includes(msgText)) {
+          msgBox.value = msgBox.value ? `${msgText}\n${msgBox.value}` : `${msgText}\n`;
+        }
+        if (enquirySection) {
+          enquirySection.scrollIntoView({ behavior: "smooth" });
+          setTimeout(() => {
+            if (nameInput) nameInput.focus({ preventScroll: true });
+          }, 450);
+        }
+      };
+
+      document.querySelectorAll(".pod-enquire-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const ed = btn.getAttribute("data-edition") || "RUH POD";
+          prefillEnquiry("RUH POD", `Edition of interest: ${ed}`);
+        });
+      });
+
+      const lushBtn = document.getElementById("lush-enquire-btn");
+      if (lushBtn) {
+        lushBtn.addEventListener("click", () => {
+          prefillEnquiry("Lush at Jenny's", "Bulk enquiry for Lush at Jenny's (Artisan Brownies / Truffles / Celebration Cakes / Corporate Desserts)");
+        });
+      }
+
+      /* 5. Enquiry Form Validation & Honest Dispatch */
+      const form = document.getElementById("corporate-enquiry-form");
+      const summaryErr = document.getElementById("form-summary-error");
+      const successPanel = document.getElementById("success-panel");
+      const successDesc = document.getElementById("success-desc");
+      const briefBox = document.getElementById("brief-box");
+      const sendEmailBtn = document.getElementById("send-email-btn");
+      const sendWaBtn = document.getElementById("send-wa-btn");
+      const copyBtn = document.getElementById("copy-brief-btn");
+      const editBtn = document.getElementById("edit-brief-btn");
+
+      if (form) {
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        let latestBrief = "";
+
+        const rules = [
+          { id: "f-name", errId: "err-name", msg: "Please enter your full name." },
+          { id: "f-company", errId: "err-company", msg: "Please enter your company name." },
+          { id: "f-designation", errId: "err-designation", msg: "Please enter your designation." },
+          { id: "f-email", errId: "err-email", msg: "Please enter a valid business email address.", email: true },
+          { id: "f-phone", errId: "err-phone", msg: "Please enter a contact phone number." },
+          { id: "f-qty", errId: "err-qty", msg: "Please enter the approximate quantity required." }
+        ];
+
+        form.addEventListener("submit", async (e) => {
+          e.preventDefault();
+          if (summaryErr) summaryErr.textContent = "";
+
+          let firstInvalidEl = null;
+          rules.forEach((rule) => {
+            const el = document.getElementById(rule.id);
+            const errEl = document.getElementById(rule.errId);
+            if (!el) return;
+            const val = el.value.trim();
+            const isValid = val.length > 0 && (!rule.email || emailRegex.test(val));
+            el.setAttribute("aria-invalid", String(!isValid));
+            if (errEl) errEl.textContent = isValid ? "" : rule.msg;
+            if (!isValid && !firstInvalidEl) firstInvalidEl = el;
+          });
+
+          if (firstInvalidEl) {
+            if (summaryErr) summaryErr.textContent = "Please review the highlighted fields above before continuing.";
+            firstInvalidEl.focus();
+            return;
+          }
+
+          const payload = {
+            enquiryType: form.enquiryType.value,
+            fullName: form.fullName.value.trim(),
+            companyName: form.companyName.value.trim(),
+            designation: form.designation.value.trim(),
+            businessEmail: form.businessEmail.value.trim(),
+            phone: form.phone.value.trim(),
+            quantity: form.quantity.value.trim(),
+            budget: form.budget.value,
+            deliveryDate: form.deliveryDate.value || "Flexible / Not specified",
+            customisation: form.customisation.value.trim() || "Standard / To be discussed",
+            message: form.message.value.trim() || "None"
+          };
+
+          const targetEmail =
+            payload.enquiryType === "Lush at Jenny's"
+              ? CONFIG.lushEmail
+              : payload.enquiryType === "Combined"
+              ? `${CONFIG.ruhEmail},${CONFIG.lushEmail}`
+              : CONFIG.ruhEmail;
+
+          latestBrief = [
+            `${payload.enquiryType} — Corporate Enquiry`,
+            `Full Name: ${payload.fullName}`,
+            `Company Name: ${payload.companyName}`,
+            `Designation: ${payload.designation}`,
+            `Business Email: ${payload.businessEmail}`,
+            `Phone: ${payload.phone}`,
+            `Quantity Required: ${payload.quantity}`,
+            `Budget: ${payload.budget}`,
+            `Expected Delivery Date: ${payload.deliveryDate}`,
+            `Customisation Requirements: ${payload.customisation}`,
+            `Message: ${payload.message}`
+          ].join("\n");
+
+          if (FORM_SUBMISSION_ENDPOINT) {
+            try {
+              const res = await fetch(FORM_SUBMISSION_ENDPOINT, {
+                method: "POST",
+                headers: { "Content-Type": "application/json", Accept: "application/json" },
+                body: JSON.stringify(payload)
+              });
+              if (!res.ok) throw new Error("Endpoint error");
+            } catch {
+              if (summaryErr) {
+                summaryErr.textContent = "Automated submission failed; please dispatch your prepared brief via Email or WhatsApp below.";
+              }
+            }
+          }
+
+          if (successDesc) {
+            successDesc.textContent = FORM_SUBMISSION_ENDPOINT
+              ? `Thank you, ${payload.fullName}. Your enquiry has been recorded and can also be shared directly via Email or WhatsApp below.`
+              : `Your brief for ${payload.companyName} (${payload.quantity}) is formatted below. Choose Email or WhatsApp to send it directly to our corporate desk.`;
+          }
+          if (briefBox) briefBox.textContent = latestBrief;
+          if (sendEmailBtn) {
+            sendEmailBtn.textContent = payload.enquiryType === "Combined" ? "Email Both Desks" : `Email ${targetEmail}`;
+            sendEmailBtn.href = `mailto:${targetEmail}?subject=${encodeURIComponent(payload.enquiryType + " Enquiry — " + payload.companyName)}&body=${encodeURIComponent(latestBrief)}`;
+          }
+          if (sendWaBtn) {
+            sendWaBtn.href = `${CONFIG.whatsappBase}&text=${encodeURIComponent(latestBrief)}`;
+          }
+
+          form.hidden = true;
+          if (successPanel) successPanel.hidden = false;
+        });
+
+        if (copyBtn) {
+          copyBtn.addEventListener("click", async () => {
+            if (!latestBrief) return;
+            try {
+              await navigator.clipboard.writeText(latestBrief);
+              copyBtn.textContent = "Copied";
+              setTimeout(() => { copyBtn.textContent = "Copy Brief"; }, 2500);
+            } catch {
+              copyBtn.textContent = "Select Text Above";
+            }
+          });
+        }
+
+        if (editBtn) {
+          editBtn.addEventListener("click", () => {
+            if (successPanel) successPanel.hidden = true;
+            form.hidden = false;
+          });
+        }
+      }
+    })();
+  </script>
 </body>
 </html>
