@@ -86,30 +86,45 @@
       return;
     }
 
+    const revealElementAndChildren = (el) => {
+      el.classList.add("is-visible");
+    };
+
     const revealVisibleAndAbove = () => {
-      const triggerY = window.innerHeight * 0.96;
+      const triggerY = window.innerHeight * 1.05;
       elements.forEach((el) => {
         if (!el.classList.contains("is-visible") && el.getBoundingClientRect().top <= triggerY) {
-          el.classList.add("is-visible");
+          revealElementAndChildren(el);
         }
       });
+
+      if (window.location.hash) {
+        const target = document.querySelector(window.location.hash);
+        if (target) {
+          if (target.hasAttribute("data-reveal")) revealElementAndChildren(target);
+          target.querySelectorAll("[data-reveal]").forEach(revealElementAndChildren);
+          const parentReveal = target.closest("[data-reveal]");
+          if (parentReveal) revealElementAndChildren(parentReveal);
+        }
+      }
     };
 
     const revealObserver = new IntersectionObserver(
       (entries, obs) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
+            revealElementAndChildren(entry.target);
             obs.unobserve(entry.target);
           }
         });
       },
-      { threshold: 0.05, rootMargin: "0px 0px -16px 0px" }
+      { threshold: 0.04, rootMargin: "0px 0px -10px 0px" }
     );
 
     elements.forEach((el) => revealObserver.observe(el));
     window.addEventListener("scroll", revealVisibleAndAbove, { passive: true });
     window.addEventListener("hashchange", () => setTimeout(revealVisibleAndAbove, 60));
+    window.addEventListener("load", () => setTimeout(revealVisibleAndAbove, 80));
     revealVisibleAndAbove();
   }
 
