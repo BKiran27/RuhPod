@@ -34,10 +34,12 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  overflow-x: clip;
 }
 
 body {
   margin: 0;
+  overflow-x: clip;
   font-family: var(--font-sans);
   font-weight: 400;
   line-height: 1.72;
@@ -1470,10 +1472,29 @@ textarea {
     --header-height: 68px;
   }
 
+  .header-inner {
+    gap: 0.5rem;
+  }
+
+  .brand-logo-img {
+    height: 31px;
+    max-width: 140px;
+  }
+
+  .header-actions {
+    gap: 0.45rem;
+  }
+
   .btn-nav-enquiry {
-    padding: 0.56rem 0.9rem;
-    font-size: 0.66rem;
-    letter-spacing: 0.08em;
+    padding: 0.5rem 0.72rem;
+    font-size: 0.62rem;
+    letter-spacing: 0.06em;
+  }
+
+  .nav-toggle {
+    width: 36px;
+    height: 36px;
+    padding: 0 7px;
   }
 
   .timeline-track,

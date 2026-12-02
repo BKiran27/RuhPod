@@ -86,6 +86,15 @@
       return;
     }
 
+    const revealVisibleAndAbove = () => {
+      const triggerY = window.innerHeight * 0.96;
+      elements.forEach((el) => {
+        if (!el.classList.contains("is-visible") && el.getBoundingClientRect().top <= triggerY) {
+          el.classList.add("is-visible");
+        }
+      });
+    };
+
     const revealObserver = new IntersectionObserver(
       (entries, obs) => {
         entries.forEach((entry) => {
@@ -95,10 +104,13 @@
           }
         });
       },
-      { threshold: 0.1, rootMargin: "0px 0px -24px 0px" }
+      { threshold: 0.05, rootMargin: "0px 0px -16px 0px" }
     );
 
     elements.forEach((el) => revealObserver.observe(el));
+    window.addEventListener("scroll", revealVisibleAndAbove, { passive: true });
+    window.addEventListener("hashchange", () => setTimeout(revealVisibleAndAbove, 60));
+    revealVisibleAndAbove();
   }
 
   /* ------------------------------------------------------------------------
@@ -346,7 +358,8 @@
       if (confirmEmailBtn) {
         const subject = encodeURIComponent(`${data.brand} Enquiry — ${data.company} (${data.quantity})`);
         const body = encodeURIComponent(latestFormattedBody);
-        confirmEmailBtn.textContent = `Email ${targetEmail}`;
+        confirmEmailBtn.textContent =
+          data.brand === "Combined" ? "Email Both Desks" : `Email ${targetEmail}`;
         confirmEmailBtn.href = `mailto:${targetEmail}?subject=${subject}&body=${body}`;
       }
 
