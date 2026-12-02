@@ -1,5 +1,5 @@
 /* ==========================================================================
-   RUH POD — Minimal Corporate Website Interactions
+   RUH POD — Luxury Corporate Experience Interactions
    ========================================================================== */
 
 (function () {
@@ -10,12 +10,11 @@
     lushEmail: "lushatjennybulk@gmail.com",
     phoneDisplay: "+91 94812 41290",
     whatsappNumber: "919481241290",
-    cataloguePath: "assets/ruh-pod-corporate-catalogue.pdf",
-    formEndpoint: ""
+    cataloguePath: "assets/ruh-pod-corporate-catalogue.pdf"
   };
 
   /* ------------------------------------------------------------------------
-     1. Sticky Header State, Mobile Drawer & Active Navigation
+     1. Sticky Header, Mobile Drawer & Active Navigation Highlight
      ------------------------------------------------------------------------ */
   function initNavigation() {
     const header = document.getElementById("site-header");
@@ -25,7 +24,7 @@
 
     const updateHeaderScroll = () => {
       if (!header) return;
-      header.classList.toggle("is-scrolled", window.scrollY > 12);
+      header.classList.toggle("is-scrolled", window.scrollY > 14);
     };
 
     window.addEventListener("scroll", updateHeaderScroll, { passive: true });
@@ -75,7 +74,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     2. Subtle Scroll Reveal
+     2. Subtle Scroll-Triggered Content Reveals
      ------------------------------------------------------------------------ */
   function initScrollReveal() {
     const elements = document.querySelectorAll("[data-reveal]");
@@ -103,7 +102,120 @@
   }
 
   /* ------------------------------------------------------------------------
-     3. Toast Helper & Corporate Brochure Download
+     3. Interactive 7-Day Journey Timeline
+     ------------------------------------------------------------------------ */
+  function initJourneyTimeline() {
+    const nodes = document.querySelectorAll(".timeline-node[data-day]");
+    const dayEl = document.getElementById("stage-day");
+    const ritualEl = document.getElementById("stage-ritual");
+    const bodyEl = document.getElementById("stage-body");
+
+    if (!nodes.length || !dayEl || !ritualEl || !bodyEl) return;
+
+    const timelineContent = {
+      "1": {
+        title: "Day 01 — Unbox & Pause",
+        ritual: "Envelope 01 · QR Audio Message by Jenifer",
+        body: "Open the welcome card and unseal the first gold-stamped envelope. Scan the QR code to listen to Jenifer’s opening audio reflection, take a mindful pause away from your desk, and set a calm tone for the week ahead."
+      },
+      "2": {
+        title: "Day 02 — Sight",
+        ritual: "Envelope 02 · QR Audio Message by Jenifer",
+        body: "Discover thoughtful presentation. Unseal Day Two’s envelope, notice the deliberate restraint and textures inside your box, and listen to Jenifer’s guided reflection on noticing beauty in the ordinary."
+      },
+      "3": {
+        title: "Day 03 — Smell",
+        ritual: "Envelope 03 · QR Audio Message by Jenifer",
+        body: "Experience carefully selected aromas. Open the wellness tea tin, breathe in the natural fragrance of rolled tea leaves before steeping, and scan the QR code for Day Three’s guided audio pause."
+      },
+      "4": {
+        title: "Day 04 — Touch",
+        ritual: "Envelope 04 · QR Audio Message by Jenifer",
+        body: "Reconnect with physical textures. Hold the smooth natural grounding stone, linen card stock, and engraved brass pendant while listening to Jenifer guide you back to tactile presence."
+      },
+      "5": {
+        title: "Day 05 — Taste",
+        ritual: "Envelope 05 · QR Audio Message by Jenifer",
+        body: "Enjoy tea and handcrafted treats. Steep a fresh infusion using the gold tea strainer, savour an artisan truffle unhurriedly, and follow Day Five’s reflection."
+      },
+      "6": {
+        title: "Day 06 — Hearing",
+        ritual: "Envelope 06 · QR Audio Message by Jenifer",
+        body: "Listen within and around you. With Day Six’s envelope and audio recording, step back from constant digital notifications and create quiet space for clearer perspective."
+      },
+      "7": {
+        title: "Day 07 — Integration",
+        ritual: "Envelope 07 · QR Audio Message by Jenifer",
+        body: "Carry one meaningful thought into action. Close the seven-day ritual with the final sealed card and guided recording — leaving behind a grounding stone, medallion keepsake, and lasting habit of calm."
+      }
+    };
+
+    nodes.forEach((node) => {
+      node.addEventListener("click", () => {
+        const day = node.getAttribute("data-day") || "1";
+        const entry = timelineContent[day];
+        if (!entry) return;
+
+        nodes.forEach((n) => {
+          const active = n === node;
+          n.classList.toggle("is-active", active);
+          n.setAttribute("aria-selected", String(active));
+        });
+
+        dayEl.textContent = entry.title;
+        ritualEl.textContent = entry.ritual;
+        bodyEl.textContent = entry.body;
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     4. Collection & Lush at Jenny's Enquiry Pre-Fill
+     ------------------------------------------------------------------------ */
+  function scrollToEnquiry(brandValue, messagePrefix) {
+    const brandSelect = document.getElementById("field-brand");
+    const messageInput = document.getElementById("field-message");
+    const nameInput = document.getElementById("field-name");
+    const contactSection = document.getElementById("contact");
+
+    if (brandSelect && brandValue) {
+      brandSelect.value = brandValue;
+    }
+
+    if (messageInput && messagePrefix && !messageInput.value.includes(messagePrefix)) {
+      messageInput.value = messageInput.value
+        ? `${messagePrefix}\n${messageInput.value}`
+        : `${messagePrefix}\n`;
+    }
+
+    if (contactSection) {
+      contactSection.scrollIntoView({ behavior: "smooth" });
+      setTimeout(() => {
+        if (nameInput) nameInput.focus({ preventScroll: true });
+      }, 500);
+    }
+  }
+
+  function initEnquiryTriggers() {
+    document.querySelectorAll(".pod-enquiry-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const podName = btn.getAttribute("data-pod-name") || "RUH POD";
+        scrollToEnquiry("RUH POD", `Edition of interest: ${podName}`);
+      });
+    });
+
+    document.querySelectorAll(".lush-enquiry-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        scrollToEnquiry(
+          "Lush at Jenny's",
+          "Enquiry for Lush at Jenny's (Artisan Brownies / Truffles / Celebration Cakes / Corporate Desserts)"
+        );
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     5. Toast Helper & Brochure PDF Download
      ------------------------------------------------------------------------ */
   let toastTimeout = null;
   function showToast(message) {
@@ -146,7 +258,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     4. Corporate Enquiry Form Validation & Dispatch
+     6. Corporate Enquiry Form Validation & Dispatch
      ------------------------------------------------------------------------ */
   function initEnquiryForm() {
     const form = document.getElementById("corporate-enquiry-form");
@@ -156,13 +268,15 @@
     const previewEl = document.getElementById("confirmation-preview");
     const confirmEmailBtn = document.getElementById("confirm-email-btn");
     const confirmWhatsappBtn = document.getElementById("confirm-whatsapp-btn");
+    const copyBriefBtn = document.getElementById("copy-brief-btn");
     const resetBtn = document.getElementById("reset-form-btn");
 
     if (!form) return;
 
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    let latestFormattedBody = "";
 
-    form.addEventListener("submit", async (event) => {
+    form.addEventListener("submit", (event) => {
       event.preventDefault();
       if (statusEl) statusEl.textContent = "";
 
@@ -179,7 +293,7 @@
 
       if (firstInvalid) {
         if (statusEl) {
-          statusEl.textContent = "Please complete all required corporate enquiry fields with valid details.";
+          statusEl.textContent = "Please complete all required fields with a valid business email.";
         }
         firstInvalid.focus();
         return;
@@ -206,11 +320,11 @@
           ? `${RUH_POD_CONFIG.businessEmail},${RUH_POD_CONFIG.lushEmail}`
           : RUH_POD_CONFIG.businessEmail;
 
-      const formattedBody = [
+      latestFormattedBody = [
         `${data.brand} — Corporate Enquiry`,
         `Enquiry For: ${data.brand}`,
-        `Name: ${data.name}`,
-        `Company: ${data.company}`,
+        `Full Name: ${data.name}`,
+        `Company Name: ${data.company}`,
         `Designation: ${data.designation}`,
         `Business Email: ${data.email}`,
         `Phone Number: ${data.phone}`,
@@ -221,44 +335,41 @@
         `Additional Message: ${data.message}`
       ].join("\n");
 
-      if (RUH_POD_CONFIG.formEndpoint) {
-        try {
-          const response = await fetch(RUH_POD_CONFIG.formEndpoint, {
-            method: "POST",
-            headers: { "Content-Type": "application/json", Accept: "application/json" },
-            body: JSON.stringify(data)
-          });
-          if (!response.ok) throw new Error("Submission failed");
-        } catch {
-          if (statusEl) {
-            statusEl.textContent = "Direct submission encountered an issue. Please send via Email or WhatsApp below.";
-          }
-        }
-      }
-
       if (summaryEl) {
-        summaryEl.textContent = `Prepared corporate brief for ${data.company} (${data.quantity}). Send directly to ${targetEmail} or WhatsApp (${RUH_POD_CONFIG.phoneDisplay}) below:`;
+        summaryEl.textContent = `Prepared corporate brief for ${data.company} (${data.quantity}). Send directly via Email (${targetEmail}) or WhatsApp (${RUH_POD_CONFIG.phoneDisplay}) below:`;
       }
 
       if (previewEl) {
-        previewEl.textContent = formattedBody;
+        previewEl.textContent = latestFormattedBody;
       }
 
       if (confirmEmailBtn) {
         const subject = encodeURIComponent(`${data.brand} Enquiry — ${data.company} (${data.quantity})`);
-        const body = encodeURIComponent(formattedBody);
+        const body = encodeURIComponent(latestFormattedBody);
         confirmEmailBtn.textContent = `Email ${targetEmail}`;
         confirmEmailBtn.href = `mailto:${targetEmail}?subject=${subject}&body=${body}`;
       }
 
       if (confirmWhatsappBtn) {
-        const waText = encodeURIComponent(formattedBody);
+        const waText = encodeURIComponent(latestFormattedBody);
         confirmWhatsappBtn.href = `https://api.whatsapp.com/send?phone=${RUH_POD_CONFIG.whatsappNumber}&text=${waText}`;
       }
 
       form.hidden = true;
       if (confirmationPanel) confirmationPanel.hidden = false;
     });
+
+    if (copyBriefBtn) {
+      copyBriefBtn.addEventListener("click", async () => {
+        if (!latestFormattedBody) return;
+        try {
+          await navigator.clipboard.writeText(latestFormattedBody);
+          showToast("Corporate enquiry brief copied to clipboard.");
+        } catch {
+          showToast("Unable to copy automatically — please select and copy the brief above.");
+        }
+      });
+    }
 
     if (resetBtn) {
       resetBtn.addEventListener("click", () => {
@@ -269,7 +380,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     5. Footer Year & Init
+     7. Footer Year & Init
      ------------------------------------------------------------------------ */
   function initFooterYear() {
     const yearEl = document.getElementById("current-year");
@@ -279,6 +390,8 @@
   document.addEventListener("DOMContentLoaded", () => {
     initNavigation();
     initScrollReveal();
+    initJourneyTimeline();
+    initEnquiryTriggers();
     initCatalogueLinks();
     initEnquiryForm();
     initFooterYear();
