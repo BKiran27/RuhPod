@@ -253,14 +253,17 @@ blockquote {
 }
 
 .lead {
-  font-size: clamp(1rem, 1.35vw, 1.16rem);
-  line-height: 1.75;
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: clamp(1rem, 1.35vw, 1.14rem);
+  line-height: 1.78;
+  letter-spacing: 0.012em;
   color: var(--charcoal-soft);
 }
 
 .section--forest .lead,
 .section--deep .lead {
-  color: rgba(248, 245, 237, 0.84);
+  color: rgba(248, 245, 237, 0.9);
 }
 
 .hairline-divider {
@@ -1547,6 +1550,27 @@ blockquote {
   align-items: center;
 }
 
+.lush-content {
+  display: grid;
+  gap: 1.1rem;
+  justify-items: start;
+}
+
+.lush-content .heading-lg em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--gold-light);
+}
+
+.lush-kicker {
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+
 .lush-media {
   border: 1px solid var(--border-gold);
   border-radius: var(--radius-md);
@@ -1574,33 +1598,56 @@ blockquote {
 
 .lush-offerings {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-  gap: 0.85rem;
-  margin-block: 1.4rem;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.9rem;
+  width: 100%;
+  margin-block: 0.35rem 0.6rem;
 }
 
 .lush-item {
-  padding: 0.95rem 1.05rem;
-  background-color: rgba(248, 245, 237, 0.05);
-  border: 1px solid var(--border-dark);
+  padding: 1.1rem 1.2rem;
+  background-color: rgba(18, 61, 50, 0.42);
+  border: 1px solid rgba(200, 169, 107, 0.34);
+  border-radius: var(--radius-sm);
 }
 
 .lush-item__title {
   font-family: var(--font-serif);
-  font-size: 1.22rem;
+  font-size: 1.28rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
   color: var(--gold-light);
 }
 
 .lush-item__text {
-  font-size: 0.86rem;
-  color: rgba(248, 245, 237, 0.8);
-  margin-top: 0.25rem;
+  font-size: 0.88rem;
+  line-height: 1.65;
+  letter-spacing: 0.01em;
+  color: rgba(248, 245, 237, 0.88);
+  margin-top: 0.3rem;
 }
 
 .lush-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.85rem;
+  align-items: center;
+  gap: 0.85rem 1.15rem;
+}
+
+.lush-email-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.86rem;
+  letter-spacing: 0.04em;
+  color: var(--gold-light);
+  border-bottom: 1px solid rgba(223, 200, 150, 0.48);
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.lush-email-link:hover {
+  color: var(--ivory);
+  border-color: var(--ivory);
 }
 
 /* ==========================================================================
