@@ -214,14 +214,35 @@
     return Array.from((ctx || document).querySelectorAll(sel));
   }
 
+  const IMAGE_DIMS = {
+    "assets/images/hero-pod": [1600, 1921],
+    "assets/images/pod-1": [1600, 1066],
+    "assets/images/pod-2": [1600, 1066],
+    "assets/images/pod-3": [1600, 2402],
+    "assets/images/pod-4-ai-detox": [1600, 1073],
+    "assets/images/core-box": [1600, 1382],
+    "assets/images/sensory-journey-card": [1600, 1066],
+    "assets/images/customisation-example": [1600, 1066],
+    "assets/images/lush-at-jennys": [1600, 1073],
+    "assets/images/corporate-gifting-story": [1600, 1600]
+  };
+
   function setPictureSources(prefix, imgEl, webpSourceEl, altText) {
     if (webpSourceEl) {
       webpSourceEl.srcset = prefix + "-800w.webp 800w, " + prefix + "-1600w.webp 1600w";
     }
     if (imgEl) {
+      const dims = IMAGE_DIMS[prefix];
+      if (dims) {
+        imgEl.width = dims[0];
+        imgEl.height = dims[1];
+      }
       imgEl.src = prefix + "-1600w.jpg";
       imgEl.srcset = prefix + "-800w.jpg 800w, " + prefix + "-1600w.jpg 1600w";
       imgEl.alt = altText;
+      imgEl.classList.remove("stage-animating");
+      void imgEl.offsetWidth;
+      imgEl.classList.add("stage-animating");
     }
   }
 
@@ -232,20 +253,50 @@
   }
 
   // --------------------------------------------------------------------------
-  // 1. Scroll UI (Sticky Header, Active Link, Back to Top, Reveal Observer)
+  // 1. Scroll UI (Progress Bar, Sticky Header, Parallax, Active Link, Back to Top)
   // --------------------------------------------------------------------------
   const siteHeader = qs("#siteHeader");
   const backToTop = qs("#backToTop");
   const navLinks = qsa(".nav-desktop__link");
+  const scrollProgressBar = qs("#scrollProgressBar");
+  const parallaxEls = qsa("[data-parallax]");
+  let scrollRafPending = false;
 
-  function onScroll() {
+  function updateScrollEffects() {
+    scrollRafPending = false;
     const y = window.scrollY || window.pageYOffset;
+    const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+
     if (siteHeader) siteHeader.classList.toggle("is-scrolled", y > 24);
     if (backToTop) backToTop.classList.toggle("is-visible", y > 520);
+    if (scrollProgressBar) {
+      const pct = Math.min(1, Math.max(0, y / maxScroll));
+      scrollProgressBar.style.transform = "scaleX(" + pct.toFixed(4) + ")";
+    }
+
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reduced && window.innerWidth >= 900) {
+      parallaxEls.forEach(function (el) {
+        const speed = Number(el.getAttribute("data-parallax")) || 0.05;
+        const offset = Math.min(28, Math.max(-28, y * speed));
+        el.style.transform = "translate3d(0, " + offset.toFixed(1) + "px, 0)";
+      });
+    } else {
+      parallaxEls.forEach(function (el) {
+        el.style.transform = "";
+      });
+    }
+  }
+
+  function onScroll() {
+    if (!scrollRafPending) {
+      scrollRafPending = true;
+      requestAnimationFrame(updateScrollEffects);
+    }
   }
 
   window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
+  updateScrollEffects();
 
   if (backToTop) {
     backToTop.addEventListener("click", function () {
@@ -993,6 +1044,8 @@
       radio.checked = true;
       syncChoiceCards();
     }
+    const qEd = qs("#qEdition");
+    if (qEd) qEd.value = editionName;
     goToStep(2); // Jump cleanly to Step 3 (Quantity) after pre-filling Edition
     scrollToElement(proposalSection);
   }
@@ -1016,6 +1069,7 @@
       const occSelect = qs("#giftingOccasion");
       if (occSelect) occSelect.value = purpose;
 
+      const qType = qs("#qEnquiryType");
       if (purpose.indexOf("Lush at Jenny's") !== -1) {
         const lushRadio = qsa('input[name="enquiryType"]', proposalForm).find(function (r) {
           return r.value.indexOf("Lush at Jenny's Bulk") !== -1;
@@ -1025,15 +1079,131 @@
         });
         if (lushRadio) lushRadio.checked = true;
         if (lushEdition) lushEdition.checked = true;
+        if (qType) qType.value = "Lush at Jenny's";
       } else {
         const ruhRadio = qsa('input[name="enquiryType"]', proposalForm).find(function (r) {
           return r.value === "RUH POD Corporate Boxes";
         });
         if (ruhRadio) ruhRadio.checked = true;
+        if (qType) qType.value = "RUH POD";
       }
       syncChoiceCards();
       goToStep(0);
       scrollToElement(proposalSection);
+    });
+  });
+
+  // --------------------------------------------------------------------------
+  // 7. Enquiry Mode Switcher (Guided 7-Step vs Quick 1-Screen) & FAQ Accordion
+  // --------------------------------------------------------------------------
+  const modeTabs = qsa("[data-enquiry-mode]");
+  const panelBuilder = qs("#panelBuilder");
+  const panelQuick = qs("#panelQuick");
+  const quickForm = qs("#quickEnquiryForm");
+  const quickDispatchBox = qs("#quickDispatchBox");
+  const qWhatsAppBtn = qs("#qWhatsAppBtn");
+  const qEmailBtn = qs("#qEmailBtn");
+  const qDateEl = qs("#qDate");
+
+  if (qDateEl) {
+    qDateEl.min = new Date().toISOString().split("T")[0];
+  }
+
+  modeTabs.forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      const mode = tab.getAttribute("data-enquiry-mode");
+      modeTabs.forEach(function (t) {
+        const active = t === tab;
+        t.classList.toggle("is-active", active);
+        t.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      if (panelBuilder && panelQuick) {
+        const showBuilder = mode === "builder";
+        panelBuilder.hidden = !showBuilder;
+        panelBuilder.classList.toggle("is-active", showBuilder);
+        panelQuick.hidden = showBuilder;
+        panelQuick.classList.toggle("is-active", !showBuilder);
+      }
+    });
+  });
+
+  if (quickForm) {
+    quickForm.addEventListener("input", function (e) {
+      clearFieldError(e.target);
+    });
+
+    quickForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const qFullName = qs("#qFullName");
+      const qCompany = qs("#qCompany");
+      const qDesignation = qs("#qDesignation");
+      const qEmail = qs("#qEmail");
+      const qPhone = qs("#qPhone");
+      const qQuantity = qs("#qQuantity");
+      const qBudget = qs("#qBudget");
+      const qDate = qs("#qDate");
+
+      const checks = [
+        [qFullName, qFullName.value.trim().length >= 2, "Enter your full name."],
+        [qCompany, qCompany.value.trim().length >= 2, "Enter your company name."],
+        [qDesignation, qDesignation.value.trim().length >= 2, "Enter your designation."],
+        [qEmail, /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(qEmail.value.trim()), "Enter a valid business email."],
+        [qPhone, qPhone.value.replace(/\D/g, "").length >= 7, "Enter a valid contact or WhatsApp number."],
+        [qQuantity, qQuantity.value && Number(qQuantity.value) >= 1, "Enter quantity of 1 or more."],
+        [qBudget, Boolean(qBudget.value), "Select a budget range or 'Not sure yet'."],
+        [qDate, Boolean(qDate.value), "Select an expected delivery date."]
+      ];
+
+      let valid = true;
+      checks.forEach(function (pair) {
+        if (!pair[1]) {
+          setFieldError(pair[0], pair[2]);
+          valid = false;
+        } else {
+          clearFieldError(pair[0]);
+        }
+      });
+      if (!valid) return;
+
+      const qTypeVal = qs("#qEnquiryType").value;
+      const targetEmail = qTypeVal === "Lush at Jenny's" ? LUSH_EMAIL : RUH_EMAIL;
+      const brief = [
+        "RUH POD / LUSH CORPORATE ENQUIRY",
+        "--------------------------------",
+        "Enquiry Type: " + qTypeVal,
+        "Edition: " + qs("#qEdition").value,
+        "Quantity: " + qQuantity.value.trim(),
+        "Budget Range: " + qBudget.value,
+        "Expected Delivery Date: " + qDate.value,
+        "Name: " + qFullName.value.trim() + " (" + qDesignation.value.trim() + ")",
+        "Company: " + qCompany.value.trim(),
+        "Email: " + qEmail.value.trim(),
+        "Phone: " + qPhone.value.trim(),
+        "Customisation: " + (qs("#qCustom").value.trim() || "Standard"),
+        "Message: " + (qs("#qMsg").value.trim() || "None")
+      ].join("\n");
+
+      qWhatsAppBtn.href = "https://api.whatsapp.com/send?phone=" + WHATSAPP_NUMBER + "&text=" + encodeURIComponent(brief);
+      qEmailBtn.href =
+        "mailto:" +
+        targetEmail +
+        "?subject=" +
+        encodeURIComponent("Corporate Enquiry \u2014 " + qCompany.value.trim()) +
+        "&body=" +
+        encodeURIComponent(brief);
+
+      if (quickDispatchBox) quickDispatchBox.classList.add("is-visible");
+    });
+  }
+
+  // Corporate FAQ Accordion
+  qsa(".faq-trigger").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      const expanded = btn.getAttribute("aria-expanded") === "true";
+      const panelId = btn.getAttribute("aria-controls");
+      const panel = qs("#" + panelId);
+      btn.setAttribute("aria-expanded", expanded ? "false" : "true");
+      if (panel) panel.classList.toggle("is-open", !expanded);
     });
   });
 })();
